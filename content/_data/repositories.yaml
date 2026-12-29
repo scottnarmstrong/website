@@ -168,7 +168,8 @@
 
     - name: KPZ-directed-landscape
       url: https://github.com/scottnarmstrong/KPZ-directed-landscape
-      text: 'The directed landscape and the KPZ fixed point: the construction of the directed landscape of Dauvergne, Ortmann and Virág (contributed by Chris Janjigian), and its identification with the law given by the formulas of Matetski, Quastel and Remenik. FPP-fluctuations below is built on top of it.'
+      with: Chris Janjigian
+      text: 'The directed landscape and the KPZ fixed point: the construction of the directed landscape of Dauvergne, Ortmann and Virág, and its identification with the law given by the formulas of Matetski, Quastel and Remenik. FPP-fluctuations below is built on top of it.'
 
     - name: LiebThirring
       url: https://github.com/scottnarmstrong/LiebThirring/
