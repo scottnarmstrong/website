@@ -21,7 +21,7 @@ where $\nu>0$ is a small parameter called the *molecular diffusivity* and $\math
 <img src="/wp-content/uploads/2024/04/advection-diffusion-1024x550.jpeg" alt="Two random particle paths, red and blue, drawn over the swirling streamlines of a random incompressible vector field" width="480" loading="lazy">
 </figure>
 
-The general setup of \eqref{eq:sde} is classical. Since the vector field is incompressible, there are no sources or sinks and therefore we expect diffusion to be *enhanced* by the advection. If the vector field $\mathbf{f}(x)$ has correlations which have sufficiently fast decay, the process $X_t$ behaves diffusively for large times. Indeed, one can prove a scaling limit to a Brownian motion with covariance matrix $\sqrt{2 \overline{\mathbf{a}}}$, for some effective diffusion matrix $\overline{\mathbf{a}}$ which is larger than $\nu I_d$. What “sufficiently fast” means in this context is that there exists $\xi >2$ such that
+The general setup of \eqref{eq:sde} is classical. Since the vector field is incompressible, there are no sources or sinks and therefore we expect diffusion to be *enhanced* by the advection. If the vector field $\mathbf{f}(x)$ has correlations which have sufficiently fast decay, the process $X_t$ behaves diffusively for large times. Indeed, one can prove a scaling limit to a Brownian motion with covariance matrix $2 \overline{\mathbf{a}}$, for some effective diffusion matrix $\overline{\mathbf{a}}$ which is larger than $\nu I_d$. What “sufficiently fast” means in this context is that there exists $\xi >2$ such that
 
 $$
 \mathrm{cov} \bigl[ \mathbf{f}(x), \mathbf{f}(y) \bigr] \simeq |x-y|^{-\xi}.

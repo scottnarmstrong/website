@@ -52,7 +52,7 @@ $$
 \bar{s}_{m+1} \approx \bar{s}_m + \frac{3^{2\gamma m}}{\bar{s}_m}\,.
 $$
 
-Treating this as a continuous equation in $n = \log_3 R$, we have $\frac{d(\bar{s}^2)}{dn} \approx\gamma^{-1} 3^{2\gamma n}$, which integrates to $\bar{s}(R) \approx \gamma^{-\frac12} R^{\gamma}$.
+Treating this as a continuous equation in $n = \log_3 R$, we have $\frac{d(\bar{s}^2)}{dn} \approx 3^{2\gamma n}$, which integrates to $\bar{s}(R) \approx \gamma^{-\frac12} R^{\gamma}$.
 
 The time-space relation is $R^2 \approx \bar{s}(R) \cdot t \approx \gamma^{-\frac12} R^{\gamma} \cdot t$, giving $R \approx \gamma^{-\frac14} t^{1/(2-\gamma)}$. The variance is therefore
 

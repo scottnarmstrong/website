@@ -88,7 +88,7 @@ Here is a more precise version of our main result. 
 **Theorem (A.-Vicol 2023)**  Let $d\geq 2$ and $\alpha \in (0, \frac{1}{3})$. There exists a vector field $\mathbf{b}: [0,1] \times \mathbb{T}^d \to \mathbb{R}^d$ which belongs to $C^0_tC^{\alpha}_x \cap C^{\alpha}_t C^0_x$ and a subsequence $\{ \kappa_j \}_{j\in\mathbb{N}}$ with $\kappa_j \downarrow 0$ such that, for every mean-zero initial datum $\theta_0 \in H^1(\mathbb{T}^d)$, the (unique, classical) solutions of the initial-value problem \eqref{eq:advection-diffusion} with $\kappa=\kappa_j$ satisfy
 
 $$
-\inf_{j\in\mathbb{N}}\kappa_j \int_{(0,1) \times \mathbb{T}^d}|\nabla \theta^{\kappa_j} (t,x) |^2\,dx\,dt \geq \rho^2 \int_{(0,1) \times \mathbb{T}^d} | \theta_0 (t,x) |^2\,dx\,dt\,,
+\inf_{j\in\mathbb{N}}\kappa_j \int_{(0,1) \times \mathbb{T}^d}|\nabla \theta^{\kappa_j} (t,x) |^2\,dx\,dt \geq \rho^2 \int_{\mathbb{T}^d} | \theta_0 (x) |^2\,dx\,,
 \label{eq:main-bound}
 $$
 
