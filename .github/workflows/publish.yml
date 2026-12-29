@@ -14,9 +14,6 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm run check
-      # Preview address, before the domain is switched. To go live, delete this step.
-      - run: rm -rf _site && npm run build
-        env: { SITE_PREFIX: /website/, SITE_PREVIEW: "1" }
       - uses: actions/upload-pages-artifact@v3
       - id: deploy
         uses: actions/deploy-pages@v4
