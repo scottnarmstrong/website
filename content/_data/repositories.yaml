@@ -74,7 +74,7 @@
       url: https://github.com/scottnarmstrong/planar-superdiffusion
       with: Ahmed Bou-Rabee and Tuomo Kuusi
       ai: Paper
-      text: '[Superdiffusion and contour lines in planar random flows](https://hexagonmath.org/2612.07977v1): a particle in a planar random flow with roughness exponent $\gamma$ travels a distance of order $t^{1/(2-\gamma)}$ if $2\gamma < D$, where $D$ is the dimension of the contour lines of the stream function, and the contour lines slow it down if $2\gamma > D$, as Isichenko and Kalda predicted in 1991.'
+      text: '[Superdiffusion and contour lines in planar random flows](https://hexagonmath.org/2612.07977v1): a particle in a planar random flow with roughness exponent $\gamma$ travels a distance of order $t^{1/(2-\gamma)}$ if $2\gamma < D$, where $D$ is the dimension of the contour lines of the stream function, and the contour lines slow it down if $2\gamma > D$, as Isichenko and Kalda predicted in 1991. This extends the superdiffusion proved in [our paper](https://arxiv.org/abs/2601.22142) for small $\gamma$ to the nonperturbative regime in $d=2$. The proof uses coarse-graining.'
 
     - name: QED-dev
       url: https://github.com/scottnarmstrong/QED-dev
