@@ -1,0 +1,11 @@
+{% macro tree(list) %}
+<ol>
+{% for c in list %}
+<li id="comment-{{ c.id }}">
+<p class="meta"><strong>{% if c.url %}<a href="{{ c.url }}" rel="nofollow">{{ c.author }}</a>{% else %}{{ c.author }}{% endif %}</strong> <a href="#comment-{{ c.id }}">{{ c.date | longDate }}</a></p>
+{{ c.text | block | safe }}
+{% if c.replies.length %}{{ tree(c.replies) }}{% endif %}
+</li>
+{% endfor %}
+</ol>
+{% endmacro %}

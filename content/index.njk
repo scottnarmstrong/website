@@ -1,0 +1,36 @@
+---
+layout: base.njk
+title: Scott Armstrong’s research webpage
+description: Scott Armstrong is a CNRS Directeur de recherche at Sorbonne University (Laboratoire Jacques-Louis Lions) working in mathematical physics, probability and partial differential equations.
+permalink: /
+---
+{% import "macros.njk" as m %}
+<h1>{{ title }}</h1>
+<div class="intro">
+<img src="/wp-content/uploads/2022/10/headshot-scaled-e1665585154174-550x843.jpg" alt="Scott Armstrong" width="196" height="300">
+<div>
+{{ text.home | block | safe }}
+</div>
+</div>
+<h2 class="bar">Books/Monographs</h2>
+<ul class="papers">
+{% for p in papers.books %}<li>{{ m.paper(p, true) }}</li>
+{% endfor %}</ul>
+<h2 class="bar">Selected Papers</h2>
+<ul class="papers">
+{% for p in papers | selectedPapers %}<li>{{ m.paper(p) }}</li>
+{% endfor %}<li><a href="/publications/">Complete list of publications</a></li>
+</ul>
+<h2 class="bar">Links</h2>
+<ul>
+<li><a href="https://mathscinet.ams.org/mathscinet/MRAuthorID/734044">MathSciNet</a></li>
+<li><a href="https://scholar.google.com/citations?user=cwImU3UAAAAJ&amp;hl=en">Google Scholar</a></li>
+<li><a href="https://github.com/scottnarmstrong/">Github</a></li>
+<li><a href="https://x.com/scottnarmstrong">X/Twitter</a></li>
+</ul>
+<script>
+// Old WordPress short links such as /?p=1025
+const posts = { {% for p in collections.posts %}{% if p.data.wordpress_id %}{{ p.data.wordpress_id }}: "{{ p.url | htmlBaseUrl }}", {% endif %}{% endfor %} };
+const target = posts[new URLSearchParams(location.search).get("p")];
+if (target) location.replace(target);
+</script>

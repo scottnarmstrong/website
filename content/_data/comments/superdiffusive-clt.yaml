@@ -1,0 +1,14 @@
+- id: 463
+  author: yu gu
+  date: 2024-04-02T09:50:08
+  text: |
+    I didn’t realize that the large ellipticity contrast is actually related to the correlation property of the coefficient — originally i thought it’s just that the coefficient can be close to zero and infinity. Is this stressed somewhere in the paper I can read? Thanks!
+
+- id: 588
+  author: Scott Armstrong
+  date: 2024-05-18T10:32:57
+  reply_to: 463
+  text: |
+    I’m sorry for the late reply Yu– I was not monitoring comments and didn’t see yours until now.
+
+    In this case, the anti-symmetric part of the coefficient field is the random field, and as you know its critical (logarithmic) correlations means that its $L^2$ oscillation in a ball $B_R$ will be of order $(\log R)^{1/2}$. In $L^\infty$ it would be $\log R$. Since constant anti-symmetric matrices are not seen by the equation, what really matters in any finite domain is this oscillation. Thus, it grows like $\sqrt{\log (R) }$. But the size of the anti-symmetric matrix is related to the ellipticity. In fact, if your field is $\nu I_d + \mathbf{k}(x)$, like we have here, then the ellipticity is actually the square of the $L^2$ oscillation of $\mathbf{k}$ divided by $\nu^2$. So for this problem, ellipticity grows like the log of the length scale. This is why you are in a “race” between homogenization (making the effective ellipticity smaller) and the growing disorder (making it the ellipticity larger).

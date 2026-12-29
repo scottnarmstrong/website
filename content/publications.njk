@@ -1,0 +1,22 @@
+---
+layout: page.njk
+title: Publications and Preprints
+permalink: /publications/
+---
+{% import "macros.njk" as m %}
+<h2 class="bar">Preprints</h2>
+<ol reversed class="papers">
+{% for p in papers.preprints %}<li>{{ m.paper(p) }}</li>
+{% endfor %}</ol>
+<h2 class="bar">Books/Monographs</h2>
+<ol class="papers">
+{% for p in papers.books %}<li>{{ m.paper(p, true) }}</li>
+{% endfor %}</ol>
+<h2 class="bar">Published Articles</h2>
+<ol reversed class="papers">
+{% for p in papers.articles %}<li>{{ m.paper(p) }}</li>
+{% endfor %}</ol>
+<h2 class="bar">Unpublished papers</h2>
+<ol class="papers">
+{% for p in papers.unpublished %}<li>{{ m.paper(p) }}</li>
+{% endfor %}</ol>

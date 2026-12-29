@@ -1,0 +1,588 @@
+# Every paper is listed here once. The Papers page and the lists on the home page are generated from this file.
+# Newest first within each section. Numbering is automatic.
+#   authors, title    as printed; $...$ is LaTeX
+#   journal, details  omit for preprints
+#   links             in printed order; arXiv takes just the identifier
+#   links_note        optional text after the links
+#   note              optional italic line, e.g. a prize
+
+# Selected Papers on the home page, by arXiv identifier, in the order shown there.
+selected:
+  - '2609.27647' # Homogenization at a polynomial scale in high contrast
+  - '2601.22142' # Superdiffusion and anomalous regularization
+  - '2405.10732' # Renormalization group and elliptic homogenization
+  - '2404.01115' # Superdiffusive central limit theorem
+  - '2305.05048' # Anomalous diffusion by fractal homogenization
+  - '1909.13325' # Regularity of the surface tension
+  - '1609.09431' # Percolation clusters
+  - '1602.00512' # The additive structure
+  - '1504.02045' # Quasilinear Hamilton-Jacobi equations
+  - '1406.0996' # Convex integral functionals
+
+preprints:
+
+  - authors: S. Armstrong and A. Bou-Rabee
+    title: Fluctuation bounds for rotationally invariant first-passage percolation
+    links:
+      arXiv: '2610.42124'
+      Lean: https://github.com/nitromannitol/FPP-variance
+
+  - authors: S. Armstrong, A. Bou-Rabee and T. Kuusi
+    title: Anomalous scaling limit of a Brownian particle in a log-correlated potential
+    links:
+      arXiv: '2610.12335'
+      Lean: https://github.com/nitromannitol/subdiffusive-process
+
+  - authors: S. Armstrong, B. Avelin, T. Kuusi and A. Turpeinen
+    title: Coarse ellipticity and De Giorgi-Nash-Moser theory in the optimal range
+    links:
+      arXiv: '2610.11879'
+      Lean: https://github.com/scottnarmstrong/CoarseDeGiorgi
+
+  - authors: S. Armstrong, T. Kuusi and A. Loher
+    title: Homogenization at a polynomial scale in high contrast
+    links:
+      arXiv: '2609.27647'
+      Visual paper: https://scottnarmstrong.github.io/hcp-visual-paper/
+      Lean: https://github.com/scottnarmstrong/HighContrastHomogenization
+
+  - authors: S. Armstrong, A. Bou-Rabee and T. Kuusi
+    title: Superdiffusion and anomalous regularization in self-similar random incompressible flows
+    links:
+      arXiv: '2601.22142'
+      blog post: /2026/01/superdiffusivity-anomalous-regularization/
+      youtube: https://www.youtube.com/watch?v=4zB1WJZ2qDg
+      Lean: https://github.com/scottnarmstrong/Superdiffusion
+
+  - authors: S. Armstrong, B. Avelin, C. De Filippis, T. Kuusi and G. Mingione
+    title: Coarse-grained ellipticity and De Giorgi-Nash-Moser theory
+    links:
+      arXiv: '2601.05690'
+
+  - authors: S. Armstrong and W. Wu
+    title: The scaling limit of the continuous solid-on-solid model
+    links:
+      arXiv: '2310.13630'
+
+  - authors: S. Armstrong, B. Fehrman and J. Lin
+    title: Green function and invariant measure estimates for nondivergence form elliptic homogenization
+    links:
+      arXiv: '2211.13279'
+
+books:
+
+  - authors: S. Armstrong and T. Kuusi
+    title: Elliptic Homogenization from Qualitative to Quantitative
+    links:
+      arXiv: '2210.06488'
+      blog post: /2022/10/elliptic-homogenization-from-quantitative-to-qualitative/
+      github: https://github.com/scottnarmstrong/Homogenization
+
+  - authors: S. Armstrong, T. Kuusi and J.-C. Mourrat
+    title: Quantitative Stochastic Homogenization and Large-Scale Regularity
+    details: Grundlehren der mathematischen Wissenschaften vol. 352, Springer-Nature, Cham, 2019
+    links:
+      full text: https://doi.org/10.1007%2F978-3-030-15545-2
+      Lean: https://github.com/nitromannitol/Quantitative-Stochastic-Homogenization
+    links_note: (formalization by A. Bou-Rabee)
+
+articles:
+
+  - authors: S. Armstrong and T. Kuusi
+    title: A coarse-graining theory for elliptic operators and homogenization in high contrast
+    journal: Proc. ICM 2026
+    details: 5 (2026)
+    links:
+      journal: https://doi.org/10.1137/25M1804807
+      arXiv: '2509.24887'
+
+  - authors: S. Armstrong and V. Vicol
+    title: 'Anomalous diffusion via iterative quantitative homogenization: an overview of the main ideas'
+    journal: Proc. 9th ECM
+    details: to appear
+    links:
+      arXiv: '2503.11744'
+
+  - authors: S. Armstrong, A. Bou-Rabee and T. Kuusi
+    title: Superdiffusive central limit theorem for a Brownian particle in a critically-correlated incompressible random drift
+    journal: Invent. Math.
+    details: to appear
+    links:
+      arXiv: '2404.01115'
+      journal: https://link.springer.com/article/10.1007/s00222-026-01455-z
+      Quanta: https://www.quantamagazine.org/new-superdiffusion-proof-probes-the-mysterious-math-of-turbulence-20250516/
+      blog post: /2024/04/superdiffusive-clt/
+      youtube: https://www.youtube.com/watch?v=ps_ikZ0MA1M
+      Lean: https://github.com/scottnarmstrong/SuperdiffusionCLT
+
+  - authors: S. Armstrong and T. Kuusi
+    title: Renormalization group and elliptic homogenization in high contrast
+    journal: Invent. Math.
+    details: 242 (2025) 895-1086
+    links:
+      arXiv: '2405.10732'
+      journal: https://doi.org/10.1007/s00222-025-01370-9
+      blog post: /2024/05/high-contrast-homogenization/
+      Lean: https://github.com/scottnarmstrong/CoarseGraining
+    note: This paper received a 2026 Frontier of Science Award.
+
+  - authors: S. Armstrong and R. Venkatraman
+    title: Optimal convergence rates for the spectrum of the graph Laplacian on Poisson point clouds
+    journal: Found. Comput. Math.
+    details: 26 (2026) 863–888
+    links:
+      arXiv: '2312.08149'
+      journal: https://doi.org/10.1007/s10208-025-09696-9
+
+  - authors: S. Armstrong and R. Venkatraman
+    title: Quantitative homogenization and large-scale regularity of Poisson point clouds
+    journal: Stoch. Partial Differ. Equ. Anal. Comput.
+    details: 14 (2026), 2311–2379
+    links:
+      arXiv: '2309.12900'
+      journal: https://doi.org/10.1007/s40072-026-00413-3
+
+  - authors: S. Armstrong and V. Vicol
+    title: Anomalous diffusion by fractal homogenization
+    journal: Ann. PDE
+    details: 11 (2025) art. 2, 145p
+    links:
+      arXiv: '2305.05048'
+      journal: https://doi.org/10.1007/s40818-024-00189-6
+      blog post: /2023/05/anomalous-diffusion-fractal-homogenization/
+      youtube: https://www.youtube.com/watch?v=XHt9od3vSFE
+      Lean: https://github.com/scottnarmstrong/AVAnomalousDiffusion
+
+  - authors: S. Armstrong and P. Dario
+    title: Quantitative hydrodynamic limits of the Langevin dynamics for gradient interface models
+    journal: Electron. J. Probab.
+    details: 29 (2024) 1-93
+    links:
+      arXiv: '2203.14926'
+      journal: https://doi.org/10.1214/23-EJP1072
+
+  - authors: S. Armstrong and R. Venkatraman
+    title: Asymptotic expansion of the spectrum for periodic Schrödinger operators
+    journal: SIAM J. Math. Anal.
+    details: 56 (2024) 1770-1808
+    links:
+      arXiv: '2209.12220'
+      journal: https://doi.org/10.1137/22M1526228
+
+  - authors: S. Armstrong, T. Kuusi and C. Smart
+    title: Large-scale analyticity and unique continuation for periodic elliptic equations
+    journal: Comm. Pure Appl. Math.
+    details: 76 (2023), 73-113
+    links:
+      arXiv: '2005.01199'
+      journal: https://doi.org/10.1002/cpa.21958
+
+  - authors: S. Armstrong and S. Serfaty
+    title: Thermal approximation of the equilibrium measure and obstacle problem
+    journal: Ann. Fac. Sci. Toulouse Math.
+    details: 31 (2022) no. 4, pp. 1085-1110
+    links:
+      arXiv: '1912.13018'
+      journal: https://doi.org/10.5802/afst.1714
+
+  - authors: S. Armstrong, S. Ferguson and T. Kuusi
+    title: Higher-order linearization and regularity in nonlinear homogenization
+    journal: Arch. Ration. Mech. Anal.
+    details: 237 (2020), 631-741
+    links:
+      arXiv: '1910.03987'
+      journal: https://doi.org/10.1007/s00205-020-01519-1
+
+  - authors: S. Armstrong and W. Wu
+    title: $C^2$ regularity of the surface tension for the $\nabla\phi$ interface model
+    journal: Comm. Pure Appl. Math.
+    details: 75 (2022), 349-421
+    links:
+      arXiv: '1909.13325'
+      journal: https://doi.org/10.1002/cpa.22031
+
+  - authors: S. Armstrong and S. Serfaty
+    title: Local laws and rigidity for Coulomb gases at any temperature
+    journal: Ann. Probab.
+    details: 49 (2021) 46-121
+    links:
+      arXiv: '1906.09848'
+      journal: https://doi.org/10.1214/20-AOP1445
+
+  - authors: D. Albritton, S. Armstrong, J.-C. Mourrat and M. Novack
+    title: Variational methods for the kinetic Fokker-Planck equation
+    journal: Anal. & PDE
+    details: 17 (2024), 1953-2010
+    links:
+      arXiv: '1902.04037'
+      journal: https://doi.org/10.2140/apde.2024.17.1953
+
+  - authors: S. Armstrong, S. Ferguson and T. Kuusi
+    title: Homogenization, linearization and large-scale regularity for nonlinear elliptic equations
+    journal: Comm. Pure Appl. Math.
+    details: 74 (2021), 286-365
+    links:
+      arXiv: '1805.00467'
+      journal: https://onlinelibrary.wiley.com/doi/10.1002/cpa.21902
+
+  - authors: S. Armstrong, A. Hannukainen, T. Kuusi and J.-C. Mourrat
+    title: An iterative method for elliptic problems with rapidly oscillating coefficients
+    journal: ESAIM Math. Model. Numer. Anal.
+    details: 55 (2021), 37-55
+    links:
+      arXiv: '1803.03551'
+      journal: https://doi.org/10.1051/m2an/2020080
+
+  - authors: S. Armstrong, A. Bordas and J.-C. Mourrat
+    title: Quantitative stochastic homogenization and regularity theory of parabolic equations
+    journal: Anal. & PDE
+    details: 11 (2018), 1945-2014
+    links:
+      arXiv: '1705.07672'
+      journal: https://doi.org/10.2140/apde.2018.11.1945
+
+  - authors: S. Armstrong and P. Dario
+    title: Elliptic regularity and quantitative homogenization on percolation clusters
+    journal: Comm. Pure Appl. Math.
+    details: 71 (2018), 1717-1849
+    links:
+      arXiv: '1609.09431'
+      journal: https://doi.org/10.1002/cpa.21726
+      Lean: https://github.com/nitromannitol/Percolation-Cluster-Homogenization
+    links_note: (formalization by A. Bou-Rabee)
+
+  - authors: S. Armstrong, T. Kuusi, J.-C. Mourrat and C. Prange
+    title: Quantitative analysis of boundary layers in periodic homogenization
+    journal: Arch. Ration. Mech. Anal.
+    details: 226 (2017), 695-741
+    links:
+      arXiv: '1607.06716'
+      journal: https://doi.org/10.1007/s00205-017-1142-z
+
+  - authors: S. Armstrong and J. Lin
+    title: Optimal quantitative estimates in stochastic homogenization for elliptic equations in nondivergence form
+    journal: Arch. Ration. Mech. Anal.
+    details: 225 (2017), 937-991
+    links:
+      arXiv: '1602.03813'
+      journal: https://doi.org/10.1007/s00205-017-1118-z
+
+  - authors: S. Armstrong, T. Kuusi and J.-C. Mourrat
+    title: The additive structure of elliptic homogenization
+    journal: Invent. Math.
+    details: 208 (2017), 999-1154
+    links:
+      arXiv: '1602.00512'
+      journal: http://link.springer.com/article/10.1007/s00222-016-0702-4
+
+  - authors: S. Armstrong, A. Gloria and T. Kuusi
+    title: Bounded correctors in almost periodic homogenization
+    journal: Arch. Ration. Mech. Anal.
+    details: 222 (2016), 393-426
+    links:
+      arXiv: '1509.08390'
+      journal: https://rdcu.be/56H1
+
+  - authors: S. Armstrong, T. Kuusi and J.-C. Mourrat
+    title: Mesoscopic higher regularity and subadditivity in elliptic homogenization
+    journal: Comm. Math. Phys.
+    details: 347 (2016), 315-361
+    links:
+      arXiv: '1507.06935'
+      journal: https://doi.org/10.1007/s00220-016-2663-2
+
+  - authors: S. Armstrong and J.-P. Daniel
+    title: Calderón-Zygmund estimates for stochastic homogenization
+    journal: J. Functional Anal.
+    details: 270 (2016), 312-329
+    links:
+      arXiv: '1504.04560'
+      journal: https://doi.org/10.1016/j.jfa.2015.09.014
+
+  - authors: S. Armstrong and P. Cardaliaguet
+    title: Stochastic homogenization of quasilinear Hamilton-Jacobi equations and geometric motions
+    journal: J. Eur. Math. Soc.
+    details: 20 (2018), 797-864
+    links:
+      arXiv: '1504.02045'
+      journal: https://doi.org/10.4171/JEMS/777
+
+  - authors: S. N. Armstrong and J.-C. Mourrat
+    title: Lipschitz regularity for elliptic equations with random coefficients
+    journal: Arch. Ration. Mech. Anal.
+    details: 219 (2016), 255-348
+    links:
+      arXiv: '1411.3668'
+      journal: https://doi.org/10.1007/s00205-015-0908-4
+
+  - authors: S. N. Armstrong, H. V. Tran and Y. Yu
+    title: Stochastic homogenization of nonconvex Hamilton-Jacobi equations in one space dimension
+    journal: J. Differential Equations
+    details: 261 (2016), 2702-2737
+    links:
+      arXiv: '1410.7053'
+      journal: https://doi.org/10.1016/j.jde.2016.05.010
+
+  - authors: S. N. Armstrong and Z. Shen
+    title: Lipschitz estimates in almost-periodic homogenization
+    journal: Comm. Pure Appl. Math.
+    details: 69 (2016), 1882-1923
+    links:
+      arXiv: '1409.2094'
+      journal: https://doi.org/10.1002/cpa.21616
+
+  - authors: S. N. Armstrong and C. K. Smart
+    title: Quantitative stochastic homogenization of convex integral functionals
+    journal: Ann. Sci. Éc. Norm. Supér.
+    details: 49 (2016), 423-481
+    links:
+      arXiv: '1406.0996'
+      journal: http://smf4.emath.fr/Publications/AnnalesENS/4_49/html/ens_ann-sc_49_423-481.php
+    note: This paper received the [2017 SIAG/APDE Prize](http://www.siam.org/prizes/sponsored/siagapde.php) for most outstanding paper in PDE.
+
+  - authors: S. N. Armstrong and O. Zeitouni
+    title: Local asymptotics for controlled martingales
+    journal: Ann. Appl. Probab.
+    details: 26 (2016), 1467-1494
+    links:
+      arXiv: '1402.2402'
+      journal: http://projecteuclid.org/euclid.aoap/1465905009
+
+  - authors: S. N. Armstrong, H. V. Tran and Y. Yu
+    title: Stochastic homogenization of a nonconvex Hamilton-Jacobi equation
+    journal: Calc. Var. Partial Differential Equations
+    details: 54 (2015), 1507-1524
+    links:
+      arXiv: '1311.2029'
+      journal: https://doi.org/10.1007/s00526-015-0833-2
+
+  - authors: S. N. Armstrong and P. Cardaliaguet
+    title: Quantitative stochastic homogenization of viscous Hamilton-Jacobi equations
+    journal: Comm. PDE
+    details: 40 (2015), 540-600
+    links:
+      arXiv: '1312.7593'
+      journal: https://doi.org/10.1080/03605302.2014.971372
+
+  - authors: S. N. Armstrong and H. V. Tran
+    title: Stochastic homogenization of viscous Hamilton-Jacobi equations and applications
+    journal: Anal. & PDE
+    details: 7-8 (2014), 1969-2007
+    links:
+      arXiv: '1310.1749'
+      journal: https://doi.org/10.2140/apde.2014.7.1969
+
+  - authors: S. N. Armstrong and H. V. Tran
+    title: Viscosity solutions of general viscous Hamilton-Jacobi equations
+    journal: Math. Ann.
+    details: 361 (2015), 647-687
+    links:
+      arXiv: '1310.4566'
+      journal: https://doi.org/10.1007/s00208-014-1088-5
+
+  - authors: S. N. Armstrong and C. K. Smart
+    title: Quantitative stochastic homogenization of elliptic equations in nondivergence form
+    journal: Arch. Ration. Mech. Anal.
+    details: 214 (2014), 867-911
+    links:
+      arXiv: '1306.5340'
+      journal: https://doi.org/10.1007/s00205-014-0765-6
+
+  - authors: S. N. Armstrong, S. Serfaty and O. Zeitouni
+    title: Remarks on a constrained optimization problem for the Ginibre ensemble
+    journal: Potential Anal.
+    details: 41 (2014), 945-958
+    links:
+      arXiv: '1304.1964'
+      journal: https://doi.org/10.1007/s11118-014-9402-0
+
+  - authors: S. N. Armstrong and C. K. Smart
+    title: Stochastic homogenization of fully nonlinear uniformly elliptic equations revisited
+    journal: Calc. Var. Partial Differential Equations
+    details: 50 (2014), 967-980
+    links:
+      arXiv: '1209.4741'
+      journal: https://doi.org/10.1007/s00526-013-0663-z
+
+  - authors: S. N. Armstrong and C. K. Smart
+    title: Regularity and stochastic homogenization of fully nonlinear equations without uniform ellipticity
+    journal: Ann. Probab.
+    details: 42 (2014), 2558-2594
+    links:
+      arXiv: '1208.4570'
+      journal: http://projecteuclid.org/euclid.aop/1412083632
+
+  - authors: S. N. Armstrong, P. Cardaliaguet and P. E. Souganidis
+    title: Error estimates and convergence rates for the stochastic homogenization of Hamilton-Jacobi equations
+    journal: J. Amer. Math. Soc.
+    details: 27 (2014), 479-540
+    links:
+      arXiv: '1206.2601'
+      journal: https://doi.org/10.1090/S0894-0347-2014-00783-9
+
+  - authors: S. N. Armstrong and P. E. Souganidis
+    title: Stochastic homogenization of level-set convex Hamilton-Jacobi equations
+    journal: Int. Math. Res. Not.
+    details: 2013 (2013), 3420-3449
+    links:
+      arXiv: '1203.6303'
+      journal: https://doi.org/10.1093/imrn/rns155
+
+  - authors: S. N. Armstrong and P. E. Souganidis
+    title: Concentration phenomena for neutronic multigroup diffusion in random environments
+    journal: Ann. Inst. H. Poincaré Anal. Non Linéaire
+    details: 30 (2013), 419-439
+    links:
+      arXiv: '1202.1246'
+      journal: https://doi.org/10.1016/j.anihpc.2012.09.002
+
+  - authors: S. N. Armstrong and P. E. Souganidis
+    title: Stochastic homogenization of $L^\infty$ variational problems
+    journal: Adv. Math.
+    details: 229 (2012), no. 6, 3508-3535
+    links:
+      arXiv: '1109.2853'
+      journal: https://doi.org/10.1016/j.aim.2012.02.018
+
+  - authors: S. N. Armstrong, B. Sirakov and C. K. Smart
+    title: Singular solutions of fully nonlinear elliptic equations and applications
+    journal: Arch. Ration. Mech. Anal.
+    details: 205 (2012), no. 2, 345-394
+    links:
+      arXiv: '1104.5338'
+      journal: https://doi.org/10.1007/s00205-012-0505-8
+
+  - authors: S. N. Armstrong, L. Silvestre and C. K. Smart
+    title: Partial regularity of solutions of fully nonlinear uniformly elliptic equations
+    journal: Comm. Pure Appl. Math.
+    details: 65 (2012), no. 8, 1169-1184
+    links:
+      arXiv: '1103.3677'
+      journal: https://doi.org/10.1002/cpa.21394
+
+  - authors: S. N. Armstrong and P. E. Souganidis
+    title: Stochastic homogenization of Hamilton-Jacobi and degenerate Bellman equations in unbounded environments
+    journal: J. Math. Pures Appl. (9)
+    details: 97 (2012), no. 5, 460-504
+    links:
+      arXiv: '1103.2814'
+      journal: https://doi.org/10.1016/j.matpur.2011.09.009
+
+  - authors: S. N. Armstrong and L. Silvestre
+    title: Unique continuation for fully nonlinear elliptic equations
+    journal: Math. Res. Lett.
+    details: 18 (2011), no. 5, 921-926
+    links:
+      arXiv: '1102.1673'
+      journal: https://doi.org/10.4310/MRL.2011.v18.n5.a9
+
+  - authors: S. N. Armstrong and B. Sirakov
+    title: Nonexistence of positive supersolutions of elliptic equations via the maximum principle
+    journal: Comm. PDE
+    details: 36 (2011), no. 11, 2011-2047
+    links:
+      arXiv: '1005.4885'
+      journal: https://doi.org/10.1080/03605302.2010.534523
+
+  - authors: S. N. Armstrong, M. G. Crandall, V. Julin, and C. K. Smart
+    title: Convexity criteria and uniqueness of absolutely minimizing functions
+    journal: Arch. Ration. Mech. Anal.
+    details: 200 (2011), no. 2, 405-443
+    links:
+      arXiv: '1003.3171'
+      journal: https://doi.org/10.1007/s00205-010-0348-0
+
+  - authors: S. N. Armstrong and B. Sirakov
+    title: Sharp Liouville results for fully nonlinear equations with power-growth nonlinearities
+    journal: Ann. Sc. Norm. Super. Pisa Cl. Sci. (5)
+    details: 10 (2011), no. 3, 711-728
+    links:
+      arXiv: '1001.4489'
+      journal: https://doi.org/10.2422/2036-2145.2011.3.08
+
+  - authors: S. N. Armstrong, B. Sirakov and C. K. Smart
+    title: Fundamental solutions of homogeneous fully nonlinear elliptic equations
+    journal: Comm. Pure Appl. Math.
+    details: 64 (2011), no. 6, 737-777
+    links:
+      arXiv: '0910.4002'
+      journal: https://doi.org/10.1002/cpa.20360
+
+  - authors: S. N. Armstrong, C. K. Smart and S. J. Somersille
+    title: An infinity Laplace equation with gradient term and mixed boundary conditions
+    journal: Proc. Amer. Math. Soc.
+    details: 139 (2011), no. 5, 1763-1776
+    links:
+      arXiv: '0910.3744'
+      journal: https://doi.org/10.1090/S0002-9939-2010-10666-4
+
+  - authors: S. N. Armstrong and C. K. Smart
+    title: An easy proof of Jensen’s theorem on the uniqueness of infinity harmonic functions
+    journal: Calc. Var. Partial Differential Equations
+    details: 37 (2010), 381-384
+    links:
+      arXiv: '0906.3325'
+      journal: https://doi.org/10.1007/s00526-009-0267-9
+
+  - authors: S. N. Armstrong and C. K. Smart
+    title: A finite difference approach to the infinity Laplace equation and tug-of-war games
+    journal: Trans. Amer. Math. Soc.
+    details: 364 (2012), no. 2, 595-636
+    links:
+      arXiv: '0906.2871'
+      journal: https://doi.org/10.1090/S0002-9947-2011-05289-X
+
+  - authors: S. N. Armstrong and M. Trokhimtchouk
+    title: Long-time asymptotics for fully nonlinear homogeneous parabolic equations
+    journal: Calc. Var. Partial Differential Equations
+    details: 38 (2010), 521-540
+    links:
+      arXiv: '0903.3068'
+      journal: https://doi.org/10.1007/s00526-009-0297-3
+
+  - authors: S. N. Armstrong
+    title: The Dirichlet problem for the Bellman equation at resonance
+    journal: J. Differential Equations
+    details: 247 (2009), 931-955
+    links:
+      arXiv: '0812.1327'
+      journal: https://doi.org/10.1016/j.jde.2009.03.007
+
+  - authors: S. N. Armstrong
+    title: Principal eigenvalues and an anti-maximum principle for homogeneous fully nonlinear elliptic equations
+    journal: J. Differential Equations
+    details: 246 (2009), 2958-2987
+    links:
+      arXiv: '0806.2473'
+      journal: https://doi.org/10.1016/j.jde.2008.10.026
+
+  - authors: S. N. Armstrong and C. J. Hillar
+    title: Solvability of symmetric word equations in positive definite letters
+    journal: J. Lond. Math. Soc.
+    details: (2) 76 (2007), no. 3, 777-796
+    links:
+      arXiv: math/0507306
+      journal: https://doi.org/10.1112/jlms/jdm070
+
+  - authors: S. Armstrong, K. Dykema, R. Exel and H. Li
+    title: On embeddings of full amalgamated free product $C*$-algebras
+    journal: Proc. Amer. Math. Soc.
+    details: 132 (2004), no. 7, 2019-2030
+    links:
+      arXiv: math/0210448
+      journal: https://doi.org/10.1090/S0002-9939-04-07370-8
+
+unpublished:
+
+  - authors: S. Armstrong and J. Kempe
+    title: Formalization of De Giorgi-Nash-Moser Theory in Lean
+    links:
+      arXiv: '2604.05984'
+      github: https://github.com/scottnarmstrong/DeGiorgi
+      blog post: /2026/04/formalizing-de-giorgi-nash-moser-theory-in-lean/
+      Lean formalization: https://github.com/scottnarmstrong/DeGiorgi
+
+  - authors: S. Armstrong, T. Kuusi and C. Smart
+    title: Optimal unique continuation for periodic elliptic equations on large scales
+    links:
+      arXiv: '2107.14248'

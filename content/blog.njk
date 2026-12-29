@@ -1,0 +1,7 @@
+---
+layout: page.njk
+title: Scott Armstrong’s Blog
+permalink: /blog/
+---
+{% import "macros.njk" as m %}
+{{ m.postList(collections.posts, comments) }}

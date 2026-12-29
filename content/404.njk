@@ -1,0 +1,11 @@
+---
+layout: page.njk
+title: Page not found
+permalink: /404.html
+eleventyExcludeFromCollections: true
+---
+<p>There is no page at this address. Perhaps it is one of these:</p>
+<ul>
+{% for label, url in site.nav %}<li><a href="{{ url }}">{{ label }}</a></li>
+{% endfor %}{% for post in collections.posts %}<li><a href="{{ post.url }}">{{ post.data.title }}</a></li>
+{% endfor %}</ul>

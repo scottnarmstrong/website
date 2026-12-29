@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.url == "/" %}{{ site.title }} - {{ site.tagline }}{% else %}{{ title }} - {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ (description or title) | plain }}">
+{% if site.preview %}<meta name="robots" content="noindex">{% endif %}
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:type" content="{% if wordpress_id or layout == 'post.njk' %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ (description or title) | plain }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="/feed.xml">
+<link rel="stylesheet" href="/css/katex/katex.min.css">
+<link rel="stylesheet" href="/css/site.css">
+<script>
+if (location.hostname === "www.scottnarmstrong.com") {
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id={{ site.analytics }}";
+  document.head.append(s);
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag("js", new Date());
+  gtag("config", "{{ site.analytics }}");
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header>
+  <div class="brand">
+    <a class="name" href="/">{{ site.title }}</a>
+    <span class="tagline">{{ site.tagline }}</span>
+  </div>
+  <nav aria-label="Main">
+    {% for label, url in site.nav %}<a href="{{ url }}"{% if page.url == url or (label == "Blog" and layout == "post.njk") %} aria-current="page"{% endif %}>{{ label }}</a>
+    {% endfor %}
+  </nav>
+</header>
+<main id="content">
+{{ content | safe }}
+</main>
+<footer>Copyright © {{ site.year }} {{ site.title }}</footer>
+</body>
+</html>

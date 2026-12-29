@@ -1,0 +1,22 @@
+{% macro linkList(item) -%}
+{% for l in item.links | links %}{% if not loop.first %} | {% endif %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}{% if item.links_note %} {{ item.links_note }}{% endif %}
+{%- endmacro %}
+
+{% macro paper(p, book) -%}
+{{ p.authors }}. {% if book %}<em>{{ p.title | inline | safe }}</em>{% else %}{{ p.title | inline | safe }}{% endif %}. {% if p.journal %}<em>{{ p.journal }}</em>, {% endif %}{% if p.details %}{{ p.details }}. {% endif %}{{ linkList(p) }}{% if p.note %}<br><em>{{ p.note | inline | safe }}</em>{% endif %}
+{%- endmacro %}
+
+{% macro postMeta(post, comments) -%}
+{% set n = comments[post.fileSlug] | length %}<p class="meta"><a href="{{ post.url }}#comments">{% if n %}{{ n }} Comment{{ "s" if n != 1 }}{% else %}Leave a Comment{% endif %}</a>{% for c in post.data.categories %}{{ " / " if loop.first else ", " }}<a href="/category/{{ c | slug }}/">{{ c }}</a>{% endfor %} / {{ post.date | longDate }}</p>
+{%- endmacro %}
+
+{% macro postList(posts, comments) %}
+{% for post in posts %}
+<article class="teaser">
+<h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+{{ postMeta(post, comments) }}
+<p>{{ post | summary | inline | safe }}</p>
+<p><a href="{{ post.url }}">Read More »</a></p>
+</article>
+{% endfor %}
+{% endmacro %}

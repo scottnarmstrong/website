@@ -1,0 +1,9 @@
+---
+layout: base.njk
+pagination: { data: collections.terms, size: 1, alias: term }
+permalink: "{{ term.url }}"
+eleventyComputed: { title: "{{ term.name }}" }
+---
+{% import "macros.njk" as m %}
+<h1>{{ term.name }}</h1>
+{{ m.postList(term.posts, comments) }}

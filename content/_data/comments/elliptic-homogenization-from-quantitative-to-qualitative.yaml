@@ -1,0 +1,38 @@
+- id: 413
+  author: Xiaoyu Wang
+  date: 2024-02-27T22:26:35
+  text: |
+    Thanks for your notes which is very helpful for me to learn this topic.
+
+    I have a confusion about the statement of Thm 1.21. Should we assume r > 2 \\Chi but not r > \\Chi? If so, in (1.172), s is larger than \\Chi and the error of correctors is smaller than \\delta.
+
+    Additionally, it seems that L^2 norm of u-u\_bar can be controlled by H-1 norm of the gradient, but I didn’t find a proof. (I know the proof for H-1^hat norm, but in chapter 1 we only use H-1 norm.) Could you give me a reference for the proof? Thanks. I guess my question might be stupid, because I am not familiar with PDE before.
+
+- id: 591
+  author: Scott Armstrong
+  date: 2024-05-18T11:50:29
+  reply_to: 413
+  text: |
+    (Sorry for the late reply to your comment, which I missed until now.)
+
+    1\. Yes, probably there is a $2\mathcal{X}$ that should be there instead of $\mathcal{X}$, but not in the statement of the theorem, only in the proof. Otherwise rename $2\mathcal{X}$ to $\mathcal{X}$. I sometimes have a hard time noticing factors of two like this, and they get dropped.
+
+    2\. The control of an $L^2$ oscillation of a function by the $H^{-1}$ norm of its gradient is proved in our “other” book with Mourrat and Kuusi, see Lemma 1.13. (The proof is to show that the estimate is a consequence of basic energy estimates for a Neumann problem in a cube.)
+
+    By the way, we have been lazy about updating our book, but we have fixed thousands Yu of typos, added material completely rewritten chapter 5. An arxiv update will be coming soon, maybe in a month or so….
+
+- id: 2755
+  author: Kenta Nakamura
+  date: 2026-06-24T13:02:12
+  text: |
+    Thank you for your excellent book on homogenization theory. I have been learning a great deal from it.
+
+    I am currently studying the proof of Proposition 5.24 and have a slight confusion.
+
+    1\. In (5.28) should the cutoff function satisfy $\1_{z+\Box_{\ell-1}} \leq \varphi \leq \1_{z+\Box_{\ell}}$ with the bound $\|\nabla^j \varphi \| \leq C/3^{j\ell}$ ?
+
+    2\. Also, I believed that (5.129) is derived from (5.119), so, even after choosing $\eps$ appropriately (say, if we take $\eps \in (0,1]$ to be a universal constant then the factor 3^{4(h-\\ell)} naturally appears), might the coefficient in front of the integral mean of $\nabla u \cdot a\nabla u$ be different?
+
+    If not, is it correct to understand the factor 3^{4(h-\\ell)} is absorbed into the existing coefficient using some relations such as $2^6 / (2-s_1-s_2)^6 \geq 1$? But I am slightly confused about the lower bound of the ratio $\Lambda_{s_1} / \lambda_{s_2}$ when $s_1$ and $s_2$ are distinct.
+
+    I apologize if I am missing something straightforward.

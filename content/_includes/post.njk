@@ -1,0 +1,20 @@
+---
+layout: base.njk
+---
+{% import "macros.njk" as m %}{% import "comment.njk" as c %}
+{% set list = comments[page.fileSlug] %}
+<article>
+<h1>{{ title }}</h1>
+{{ m.postMeta({ fileSlug: page.fileSlug, url: page.url, date: page.date, data: { categories: categories } }, comments) }}
+{{ content | safe }}
+</article>
+{% set older = collections.posts | getNextCollectionItem %}{% set newer = collections.posts | getPreviousCollectionItem %}
+<nav class="pager" aria-label="Posts">
+{% if older %}<a href="{{ older.url }}">← {{ older.data.title }}</a>{% endif %}
+{% if newer %}<a class="next" href="{{ newer.url }}">{{ newer.data.title }} →</a>{% endif %}
+</nav>
+<section id="comments">
+<h2 class="bar">{% if list.length %}{{ list.length }} Comment{{ "s" if list.length != 1 }}{% else %}Comments{% endif %}</h2>
+{% if list.length %}{{ c.tree(list | thread) }}{% endif %}
+<p>To leave a comment, <a href="mailto:{{ site.email }}?subject={{ ("Comment on: " + title) | mailSubject }}">send it to me by email</a> ({{ site.email }}) and I will post it here. Please say what name you would like shown.</p>
+</section>

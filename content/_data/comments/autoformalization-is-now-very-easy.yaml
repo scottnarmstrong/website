@@ -1,0 +1,83 @@
+- id: 2967
+  author: matilde
+  url: https://github.com/matildedol
+  date: 2026-10-05T05:03:32
+  text: |
+    hi Scott! this is of great help. how does your dependency graph or the blueprint.md file you mention in the first prompt relate to the built-in lean blueprint function that creates a blueprint out of a latex file?
+
+- id: 2968
+  author: Scott Armstrong
+  date: 2026-10-05T07:17:07
+  reply_to: 2967
+  text: |
+    No the blueprint.md is just an example, often I have a latex file for my paper instead. I don’t use the built-in lean blueprint
+
+- id: 2969
+  author: Pascal
+  date: 2026-10-05T12:35:17
+  text: |
+    Hello!
+
+    While I agree with much of the sentiment (if not all the details), I think it would be interesting if you could quantify “without too much intervention”. For example, are two questions that I think a python script should be able to answer, for each of the projects above:
+
+    1\) How many times did the agent ask you for feedback?\
+    2\) For each of those, how long (in characters) was a) the agent’s question and b) your response.
+
+- id: 2970
+  author: Kevin Buzzard
+  url: https://xenaproject.wordpress.com/2025/12/05/formalization-of-erdos-problems/
+  date: 2026-10-05T13:06:03
+  text: |
+    I attended a PDE talk by Mitchell Taylor at Imperial last week and their message was pretty much exactly the same as yours, except Mitchell did not make his instruction file public, instead he instructed people to email him if they wanted it 🙂 I think I prefer your approach!
+
+    Mitchell’s main messages in the talk were: (1) if you have a paper of <= 50 pages with all assumptions being in Lean's maths library then it is easy to formalize in 1 day. (2) For more than 50 pages it's still possible but slightly more convoluted. (3) You do not necessarily need the top models to do everything — e.g. he said that Luna was already good enough to do the formalization. This is really striking because it means that probably in a years' time the open weight models will be good enough to do what you're doing. Are you and Mitchell using the same framework? I'm assuming you're in contact with him!
+
+    After the talk I asked Mitchell what the point of formalizing PDE papers was. His answer was that a typical PDE paper might be 10 pages of explaining how the argument works and then 100 pages of gory details checking all the inequalities, and the experts just read the 10 pages and ignore the 100 pages. He envisaged a future where the 10 pages remain but the 100 pages are replaced with "here's the Lean proof, if you want to see the details then just translate it back into English using an LLM (or learn Lean ;-)" ).
+
+    He also told me the following interesting story: he was experimenting with an LLM and it claimed to resolve a big problem in the field. Mitchell could see that the argument was never going to work but the machine was confident. Mitchell then piped everything into his framework and Lean isolated the problem as an error in one of the references which the LLM had quoted.
+
+- id: 2971
+  author: Scott Armstrong
+  date: 2026-10-05T15:53:52
+  reply_to: 2969
+  text: |
+    It depends on the project. For some projects, the lean proof is based on a very shaky manuscript we are not sure is correct. Then there is a lot of intervention. Caffarelli-Kohn-Nirenberg is a good “model” case. Here is the suggested reply my agent drafted for me to send you in reply to me copy-pasting your comment to him:
+
+    Of my 170 messages, 27 concerned the mathematics or the Lean. Only 9 (about 1,500–2,200 characters in all) were my own input that changed direction: adding a force term, pointing to Kukavica’s proof and Lemarié-Rieusset’s book (which fixed the proof route), correcting the agent on Calderón–Zygmund and the parabolic metric, asking for a non-vacuity witness, and having the paper rewritten to follow the formalized route. Ten more just approved its proposals (median 41 characters). Another 26 were about README and publication, and the rest were status checks and agent management.
+
+- id: 2972
+  author: Scott Armstrong
+  date: 2026-10-05T16:00:14
+  reply_to: 2970
+  text: |
+    Interesting – I don’t know Mitchell Taylor! I think his vision about 10 pages and gory details hidden in a lean repo is exactly what I think and hope will happen.
+
+    I have a recent story kind of like what you describe in your last paragraph. One of the projects I describe above (the one with Amélie and Tuomo) was one in which lean formalization was not something that came after we found the proof. The proof was first written in lean, and the actual paper was written after. So here it was really used a research tool. I will maybe write a longer post about that if I can find the time. The very brief version is that we had a much longer and more convoluted proof attempt that we’d been working on for more than a year, which wasn’t quite right. Attempts to lean formalize it helped us narrow down where the gap was in each of the five different versions of the proof attempt we had. By comparing these, we somehow really understood more fundamentally what we were missing. Then we were able to close to gap, using a combination of human brains and agents – and we only really knew we had it when the lean was finished. Then we spent more than a month improving the proof and writing the paper (and then eventually redoing the proof in lean to follow the simplified proof).
+
+- id: 2973
+  author: Scott Armstrong
+  date: 2026-10-05T17:20:31
+  reply_to: 2972
+  text: |
+    Actually — correction — I do know Mitchell Taylor! Upon googling and seeing his picture, I realize I recently met him at Courant and we talked about lean together with Jaume de Dios Pont. (I apparently did not properly learn his surname when I met him.)
+
+    Yes, we are absolutely on the same page.
+
+- id: 2974
+  author: Lu Rongkai
+  date: 2026-10-06T16:08:42
+  text: |
+    One potentially very useful thing to mention is GPT’s new Dots feature for pro users. In this month., it appears to provide roughly 2 billion tokens per day, which changes the scale of what is practical. You can essentially give it a substantial formalization task and let it work through it over a long run(Although human checking become impractical.). At that budget, it seems entirely realistic to formalize a whole textbook within a month, rather than just individual theorems or short papers. Based on my own experiments, this looks like a genuinely different workflow for large-scale formalization.
+
+- id: 2989
+  author: Igor Kortchemski
+  url: https://igor-kortchemski.perso.math.cnrs.fr/
+  date: 2026-10-30T10:21:11
+  text: |
+    Thank you very much for sharing, this post motivated me to start learning Lean and to autoformalize. I’m amazed at how easy it is!
+
+- id: 3003
+  author: John Baldwin
+  date: 2026-12-02T14:21:31
+  text: |
+    If it’s this easy then why didn’t OpenAI provide Lean certificates for more of the papers in their big drop? It would be nice to have them for the Cosmetic Surgery paper or the Disk Embedding paper.
