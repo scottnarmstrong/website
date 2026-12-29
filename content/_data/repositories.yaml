@@ -85,7 +85,7 @@
       url: https://github.com/scottnarmstrong/quantum-diffusion
       with: Ahmed Bou-Rabee and Tuomo Kuusi
       ai: Paper
-      text: '[Quantum diffusion in Wegner’s orbital model](https://hexagonmath.org/2612.08391v1): a quantum particle in Wegner’s model on $\mathbb{Z}^3$ diffuses, for energies in the bulk of the spectrum, if the number of orbitals at each site is large enough.'
+      text: '[Quantum diffusion in Wegner’s orbital model](https://hexagonmath.org/2612.08391v1): a quantum particle in Wegner’s model on $\mathbb{Z}^3$ diffuses, for energies in the bulk of the spectrum, if the number of orbitals at each site is large enough. The proof is an induction over length scales which uses techniques from quantitative homogenization to find the diffusion constants.'
 
     - name: SpontaneousStochasticity
       url: https://github.com/scottnarmstrong/SpontaneousStochasticity
