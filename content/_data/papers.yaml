@@ -1,6 +1,6 @@
 # Every paper is listed here once. The Papers page and the lists on the home page are generated from this file.
 # Only papers with Scott's name on them, wherever they are posted (arXiv, Hexagon, a repository). AI-written papers
-# without his name go on the GitHub repositories page, under "Theorems proved by AI agents".
+# without his name go on the GitHub repositories page, marked "ai: Paper".
 # Newest first within each section. Numbering is automatic.
 #   authors, title    as printed; $...$ is LaTeX
 #   journal, details  omit for preprints

@@ -40,11 +40,11 @@ To undo a published change: `git revert <commit>`, then push.
 
 **New arXiv paper.** Add an entry at the top of `preprints` in `papers.yaml`, copying the form of its neighbors. Numbering is automatic. To feature it on the home page, add its identifier to `selected`.
 
-**Paper or AI result?** What counts is whether Scott's name is on the paper. If it is, the paper goes in `papers.yaml`, also when it is on Hexagon (use a `Hexagon` link in place of `arXiv`). If it is not, it never goes in `papers.yaml`: list its repository in the last section of `repositories.yaml`, "Theorems proved by AI agents". Ask Scott when in doubt.
+**Paper or AI result?** What counts is whether Scott's name is on the paper. If it is, the paper goes in `papers.yaml`, also when it is on Hexagon (use a `Hexagon` link in place of `arXiv`). If it is not, it never goes in `papers.yaml`: list its repository under Projects in `repositories.yaml`, with `ai: Paper`. Ask Scott when in doubt.
 
 **A preprint is published.** Move its entry to the top of `articles` (newest first), and add `journal`, `details` and a `journal` link, preferably `https://doi.org/...`. Accepted but not out: `details: to appear`.
 
-**New repository.** Only public repositories which are Scott's or joint with him; those of coauthors alone are just linked from the paper. Add it to the right section of `repositories.yaml`, and add a `Lean` link to the paper in `papers.yaml`.
+**New repository.** Only public repositories which are Scott's or joint with him; those of coauthors alone are just linked from the paper. Add it to `repositories.yaml`, in alphabetical order: under Lean formalizations if it formalizes a paper that existed before, otherwise under Projects, and add a `Lean` link to the paper in `papers.yaml`.
 
 **New post.** Create `content/posts/2027-01-15-short-title.md`; it appears at `/2027/01/short-title/`:
 
