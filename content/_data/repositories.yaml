@@ -1,5 +1,5 @@
 # The GitHub repositories page is generated from this file. Text is Markdown; $...$ is LaTeX. Keep each text to one to three sentences.
-# Two sections: Projects (Scott's projects and new papers) and Lean formalizations (of papers that existed before).
+# Three sections: Projects (Scott's projects and new papers), Lean formalizations (of papers that existed before) and Skill files.
 # Alphabetical within each.
 #   section, intro   heading, and optional text under it
 #   name, url        repository
@@ -36,10 +36,6 @@
       with: Ahmed Bou-Rabee and Tuomo Kuusi
       text: 'A formalization of the main theorems of [our paper](https://hexagonmath.org/2612.07955v1) on a diffusion in a small random drift in two dimensions, which is the critical dimension: at large scales the particle still behaves like a Brownian motion, and the relative strength of the drift decays like the inverse of the logarithm of the scale.'
 
-    - name: enslopification
-      url: https://github.com/scottnarmstrong/enslopification
-      text: 'Skill files for turning a completed Lean formalization into a human-readable paper.'
-
     - name: eth-constants
       url: https://github.com/scottnarmstrong/eth-constants
       text: 'A fork of [Anthropic’s formalization](https://github.com/anthropics/formal-math/tree/main/eth) of its 3-SAT counting algorithm. It proves an explicit cutoff above which a modified version of the algorithm does not fall back on exhaustive search.'
@@ -73,10 +69,6 @@
       with: Zohar Komargodski
       status: in progress
       text: 'A formalization of KAM and Nekhoroshev theory, with applications to celestial mechanics, Hamiltonian dynamics and nonlinear PDE, including a posteriori KAM with explicit constants and planetary KAM. The project also proves new planetary stability theorems based on the Laskar–Petit angular momentum deficit criterion, and turns numerical certificates checked by Lean’s kernel into rigorous existence and stability theorems.'
-
-    - name: LeanAutoformalizationSkills
-      url: https://github.com/scottnarmstrong/LeanAutoformalizationSkills
-      text: 'My skill files for formalizing mathematics in Lean with Claude Code and Codex.'
 
     - name: planar-superdiffusion
       url: https://github.com/scottnarmstrong/planar-superdiffusion
@@ -255,3 +247,14 @@
       palomar: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000014
       with: Ahmed Bou-Rabee
       text: 'Formalization of [Deng-Hani’s long-time derivation](https://arxiv.org/abs/2311.10082) of wave turbulence theory, including their previous papers it relies on.'
+
+- section: "Skill files"
+  repos:
+
+    - name: enslopification
+      url: https://github.com/scottnarmstrong/enslopification
+      text: 'Skill files for turning a completed Lean formalization into a human-readable paper.'
+
+    - name: LeanAutoformalizationSkills
+      url: https://github.com/scottnarmstrong/LeanAutoformalizationSkills
+      text: 'My skill files for formalizing mathematics in Lean with Claude Code and Codex.'

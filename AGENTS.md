@@ -44,7 +44,7 @@ To undo a published change: `git revert <commit>`, then push.
 
 **A preprint is published.** Move its entry to the top of `articles` (newest first), and add `journal`, `details` and a `journal` link, preferably `https://doi.org/...`. Accepted but not out: `details: to appear`.
 
-**New repository.** Only public repositories which are Scott's or joint with him; those of coauthors alone are just linked from the paper. Add it to `repositories.yaml`, in alphabetical order: under Lean formalizations if it formalizes a paper that existed before, otherwise under Projects, and add a `Lean` link to the paper in `papers.yaml`.
+**New repository.** Only public repositories which are Scott's or joint with him; those of coauthors alone are just linked from the paper. Add it to `repositories.yaml`, in alphabetical order: under Lean formalizations if it formalizes a paper that existed before, under Skill files if it holds skill files for agents, otherwise under Projects, and add a `Lean` link to the paper in `papers.yaml`.
 
 **New post.** Create `content/posts/2027-01-15-short-title.md`; it appears at `/2027/01/short-title/`:
 
