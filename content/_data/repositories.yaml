@@ -9,7 +9,7 @@
 #   palomar          optional Palomar registry link
 
 - section: "Projects"
-  intro: 'Papers marked "by AI agents" are unsigned, and I do not claim their results as my own work.'
+  intro: 'Papers marked “by AI agents” are unsigned, and I do not claim their results as my own work.'
   repos:
 
     - name: ASDExplicitGamma
