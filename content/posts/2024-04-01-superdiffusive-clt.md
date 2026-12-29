@@ -21,7 +21,7 @@ where $\nu>0$ is a small parameter called the *molecular diffusivity* and $\math
 <img src="/wp-content/uploads/2024/04/advection-diffusion-1024x550.jpeg" alt="Two random particle paths, red and blue, drawn over the swirling streamlines of a random incompressible vector field" width="480" loading="lazy">
 </figure>
 
-The general setup of \eqref{eq:sde} is classical. Since the vector field is incompressible, there are no sources or sinks and therefore we expect diffusion to be *enhanced* by the advection. If the vector field $\mathbf{f}(x)$ has correlations which have sufficiently fast decay, the process $X_t$ behaves diffusively for large times. Indeed, one can prove a scaling limit to a Brownian motion with covariance matrix $\sqrt{2 \overline{\mathbf{a}}}$, for some effective diffusion matrix $\overline{\mathbf{a}}$ which is larger than $\nu I_d$. What “sufficiently fast” means in this context, is that there exists $\xi >2$ such that
+The general setup of \eqref{eq:sde} is classical. Since the vector field is incompressible, there are no sources or sinks and therefore we expect diffusion to be *enhanced* by the advection. If the vector field $\mathbf{f}(x)$ has correlations which have sufficiently fast decay, the process $X_t$ behaves diffusively for large times. Indeed, one can prove a scaling limit to a Brownian motion with covariance matrix $\sqrt{2 \overline{\mathbf{a}}}$, for some effective diffusion matrix $\overline{\mathbf{a}}$ which is larger than $\nu I_d$. What “sufficiently fast” means in this context is that there exists $\xi >2$ such that
 
 $$
 \mathrm{cov} \bigl[ \mathbf{f}(x), \mathbf{f}(y) \bigr] \simeq |x-y|^{-\xi}.
@@ -62,7 +62,7 @@ $$
 Besides the scaling limit, this result:
 
 - Identifies the leading-order constant in the superdiffusivity, which in particular does not depend on $\nu.$
-- Goes nearly to next-order and suggests that the next term in the asymptotic expansion of $\mathbf{E}^0[ |X_t|^2 ] \bigr]$ should be of size $O( t (\log t)^{\frac 14}).$
+- Goes nearly to next-order and suggests that the next term in the asymptotic expansion of $\mathbf{E}^0[ |X_t|^2 ]$ should be of size $O( t (\log t)^{\frac 14}).$
 - Extends the previous rigorous results from $d=2$ to all dimensions $d\geq 2$. In higher dimensions $d> 2$, the typical case covered by the assumptions is when $\mathbf{f}(x)$ has a matrix potential with entries given by independent copies of the $d$-dimensional log-correlated Gaussian field. 
 
 This result is also the first *quenched* one since, in contrast to the annealed results mentioned above, it proves superdiffusivity for almost every sample of the vector field. The jump from annealed estimates to quenched estimates for this problem is not a small one. Annealed estimates are often easier to obtain because one can rely on exact formulas and Gaussian identities which are available only after taking the expectation with respect to the law of the vector field. Quenched estimates, on the other hand, require completely different arguments, and I think it is fair to say that this kind of result was not completely expected, even by experts. 
@@ -103,7 +103,7 @@ where $\mathbf{k}$ is the *stream matrix* for $\mathbf{f}$, the anti-symmetric 
 
 The invariance principle is then equivalent to a statement concerning *homogenization* for this elliptic operator. 
 
-However, this is outside the purview of classical homogenization theory as the elliptic operator we want to analyze is unbounded. Here I do not mean simply that the coefficient matrix $\nu I_d  + \mathbf{k}$ does not belong to $L^\infty$. Far worse, its $L^2$ oscillation in a ball $B_R$ scales like $\sqrt{\log R}$, which obviously diverges as $R\to \infty$. Therefore, we have a *large ellipticity contrast homogenization problem,* with the ellipticity contrast actually getting worse as a function of the scale. The need for quantitative homogenization estimates is apparent, as one needs to homogenize the scales before the growing elliptic contrast can hurt you. 
+However, this is outside the purview of classical homogenization theory as the elliptic operator we want to analyze is unbounded. Here I do not mean simply that the coefficient matrix $\nu I_d  + \mathbf{k}$ does not belong to $L^\infty$. Far worse, its $L^2$ oscillation in a ball $B_R$ scales like $\sqrt{\log R}$, which obviously diverges as $R\to \infty$. Therefore, we have a *large ellipticity contrast homogenization problem,* with the ellipticity contrast actually getting worse as a function of the scale. The need for quantitative homogenization estimates is apparent, as one needs to homogenize the scales before the growing ellipticity contrast can hurt you. 
 
 Moreover, unlike classical homogenization problems, here we need to iterate quantitative homogenization estimates an infinite number of times. This is intrinsic to the problem, since there are an infinite number of active scales responsible for the divergence of the renormalized diffusivities and thus the superdiffusivity. 
 
