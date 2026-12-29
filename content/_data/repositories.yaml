@@ -81,7 +81,7 @@
     - name: QED-dev
       url: https://github.com/scottnarmstrong/QED-dev
       status: in progress
-      text: 'Calculations of the anomalous magnetic moment of the electron, starting from the rules of quantum electrodynamics. The coefficients at one, two and three loops are proved, and four loops are in progress.'
+      text: 'Calculations of the anomalous magnetic moment of the electron. Lean proves the exact coefficients at one, two and three loops, which were found by [Schwinger](https://doi.org/10.1103/PhysRev.73.416) (1948), by [Petermann](https://doi.org/10.5169/seals-112823) and [Sommerfield](https://doi.org/10.1103/PhysRev.107.328) (1957), and by [Laporta and Remiddi](https://doi.org/10.1016/0370-2693%2896%2900439-X) (1996). Everything is derived from the rules of quantum electrodynamics, with no numerical input from the physics literature. With the measured value of $\alpha$, three loops give the first ten digits of $g/2$. The aim is a verified prediction that can be compared with experiment. [Today’s measurement](https://doi.org/10.1103/PhysRevLett.130.071801) is about 400 times more precise than the three-loop theory, which is why four loops matter. The four-loop coefficient, a sum of 891 Feynman diagrams computed by [Laporta](https://doi.org/10.1016/j.physletb.2017.06.056) in 2017, is in progress.'
 
     - name: quantum-diffusion
       url: https://github.com/scottnarmstrong/quantum-diffusion
