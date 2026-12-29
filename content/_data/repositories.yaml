@@ -94,7 +94,7 @@
 
     - name: yang-mills-informalization
       url: https://github.com/scottnarmstrong/yang-mills-informalization
-      text: 'A map, an outline and a manuscript of OpenAI’s Lean construction of four-dimensional Yang–Mills theory, in collaboration with [humanise-yang-mills](https://github.com/hairer/humanise-yang-mills).'
+      text: 'A map, an outline and a natural language manuscript of OpenAI’s Lean construction of four-dimensional Yang–Mills theory, in collaboration with [humanise-yang-mills](https://github.com/hairer/humanise-yang-mills).'
 
 - section: "Lean formalizations"
   repos:
