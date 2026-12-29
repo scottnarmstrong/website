@@ -23,6 +23,7 @@ export default function (config) {
   config.addFilter("block", block);
   config.addFilter("plain", (s) => String(s ?? "").replace(/[*`]/g, "").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/\\([$[\]_#])/g, "$1"));
   config.addFilter("longDate", (d) => toDate(d).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }));
+  config.addFilter("thousands", (n) => n.toLocaleString("en-US"));
   config.addFilter("isoDate", (d) => toDate(d).toISOString());
   config.addFilter("rfcDate", (d) => toDate(d).toUTCString().replace("GMT", "+0000"));
   config.addFilter("slug", (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-"));

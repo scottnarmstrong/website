@@ -6,6 +6,7 @@
 #   with             collaborators, printed as (with ...)
 #   status           optional, e.g. in progress
 #   ai: Paper        (or Papers) written by AI agents and unsigned; prints "Paper by AI agents."
+#   fork_of          optional original of a fork; its files are left out of the line counter
 #   palomar          optional Palomar registry link
 
 - section: "Projects"
@@ -38,6 +39,7 @@
 
     - name: eth-constants
       url: https://github.com/scottnarmstrong/eth-constants
+      fork_of: anthropics/formal-math
       text: 'A fork of [Anthropic’s formalization](https://github.com/anthropics/formal-math/tree/main/eth) of its 3-SAT counting algorithm. It proves an explicit cutoff above which a modified version of the algorithm does not fall back on exhaustive search.'
 
     - name: FPP-fluctuations

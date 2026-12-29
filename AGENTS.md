@@ -12,6 +12,7 @@ Unfinished posts can sit in `drafts/`, which git ignores.
 |---|---|
 | Papers (Papers page and the home page lists) | `content/_data/papers.yaml` |
 | GitHub repositories page | `content/_data/repositories.yaml`, introduction in `text/repositories.md` |
+| Line counter at the bottom of that page | Recounted every Monday by `.github/workflows/count-lean.yml`; by hand, `npm run count-lean` |
 | Home page text | `text/home.md` |
 | CV, Contact | `content/cv.md`, `content/contact.md` |
 | Blog posts | `content/posts/YYYY-MM-DD-short-title.md` |

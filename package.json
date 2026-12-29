@@ -7,6 +7,7 @@
     "serve": "eleventy --serve --port=8080",
     "check": "eleventy --quiet && node scripts/check.mjs",
     "links": "node scripts/external-links.mjs",
+    "count-lean": "node scripts/count-lean.mjs",
     "shots": "bash scripts/shots.sh"
   },
   "dependencies": {

@@ -1,0 +1,27 @@
+# Recounts the lines of Lean for the repositories page every Monday, commits the new total and publishes it.
+name: Count Lean lines
+on:
+  schedule: [{ cron: "17 5 * * 1" }]
+  workflow_dispatch:
+permissions: { contents: write, actions: write }
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run count-lean
+      - name: Commit and publish
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git diff --quiet content/_data/lean.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Recount the lines of Lean" content/_data/lean.json
+          git pull --rebase
+          git push
+          # A push made by a workflow does not start other workflows, so start the publication here.
+          gh workflow run publish.yml
