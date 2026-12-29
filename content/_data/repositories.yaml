@@ -258,3 +258,8 @@
     - name: LeanAutoformalizationSkills
       url: https://github.com/scottnarmstrong/LeanAutoformalizationSkills
       text: 'My skill files for formalizing mathematics in Lean with Claude Code and Codex.'
+
+    - name: math-paper-skills
+      url: https://github.com/amelieloher/math-paper-skills
+      with: Amélie Loher
+      text: 'Skill files for writing mathematics papers in LaTeX, making figures and animations, and turning a finished paper into an interactive website ([example](https://scottnarmstrong.github.io/hcp-visual-paper/)).'
