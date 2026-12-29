@@ -10,7 +10,7 @@ My research is supported by an ERC Advanced Grant (from Oct 1, 2025 – Sept 30,
 
 I am currently co-organizing the [PDE and Probability seminar](https://www.ljll.fr/gdtequapartprob/) at LJLL. It meets one Thursday afternoon per month for two one-hour talks.
 
-Recently I have become interested in (auto)formalization of mathematics using Lean, see my [list of public repositories](/lean-repositories/), my recent [blog post](/2026/10/autoformalization-is-now-very-easy/) explaining how to get LLMs to formalize mathematics in lean, and [my lean skill files](https://github.com/scottnarmstrong/LeanAutoformalizationSkills).
+Recently I have become interested in (auto)formalization of mathematics using Lean, see my [list of public repositories](/repositories/), my recent [blog post](/2026/10/autoformalization-is-now-very-easy/) explaining how to get LLMs to formalize mathematics in lean, and [my lean skill files](https://github.com/scottnarmstrong/LeanAutoformalizationSkills).
 
 I have also been involved in converting proofs written in Lean into LLM-generated, human-readable papers. For example, I used the lean code for the Yang-Mills existence proof to generate the 278-page [manuscript available here](https://github.com/scottnarmstrong/yang-mills-informalization/), using my publicly-available [enslopification skill files](https://github.com/scottnarmstrong/enslopification).
 

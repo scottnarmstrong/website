@@ -1,0 +1,257 @@
+# The GitHub repositories page is generated from this file. Text is Markdown; $...$ is LaTeX. Keep each text to one to three sentences.
+#   section, intro   heading, and optional text under it
+#   name, url        repository
+#   with             collaborators, printed as (with ...)
+#   status           optional, e.g. in progress
+#   palomar          optional Palomar registry link
+
+- section: "Formalizations of my own papers"
+  repos:
+
+    - name: AVAnomalousDiffusion
+      url: https://github.com/scottnarmstrong/AVAnomalousDiffusion
+      palomar: https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-02-000009
+      with: Vlad Vicol
+      text: 'A formalization of [our paper](https://doi.org/10.1007/s40818-024-00189-6) on anomalous diffusion by iterative quantitative homogenization.'
+
+    - name: AVAnomalousRegularization
+      url: https://github.com/scottnarmstrong/AVAnomalousRegularization
+      with: Vlad Vicol
+      text: 'Built on top of [AVAnomalousDiffusion](https://github.com/scottnarmstrong/AVAnomalousDiffusion). A complete formalization of [our paper](https://hexagonmath.org/2611.00165v1) on anomalous regularization of passive scalars up to the Obukhov–Corrsin exponent: for every $s<\frac12(1-\alpha)$, the solutions of the advection-diffusion equation are bounded in $C^{0,s}$ at positive times, uniformly in the diffusivity in a union of bands accumulating at zero.'
+
+    - name: ASDExplicitGamma
+      url: https://github.com/scottnarmstrong/ASDExplicitGamma
+      with: Ahmed Bou-Rabee and Tuomo Kuusi
+      text: 'Built on top of [Superdiffusion](https://github.com/scottnarmstrong/Superdiffusion). Computes an explicit threshold for the self-similarity exponent $\gamma$ in the renormalization induction at the heart of [our paper](https://arxiv.org/abs/2601.22142) (Proposition 3.1): for a concrete Gaussian model in $d=2$, the induction holds for $\gamma \leq 0.00034$. [This document](https://github.com/scottnarmstrong/ASDExplicitGamma/blob/main/docs/CHANGES-FROM-THE-PAPER.md) explains what was changed in the arguments.'
+
+    - name: boundary-layers
+      url: https://github.com/scottnarmstrong/boundary-layers
+      text: 'Formalizes the main theorems of [our paper](https://doi.org/10.1007/s00205-017-1142-z) with Kuusi, Mourrat and Prange on boundary layers in periodic homogenization, and of two papers of Shen and Zhuge ([2018](https://doi.org/10.1002/cpa.21740), [2020](https://doi.org/10.4171/jems/976)). The repository also contains, and formalizes, two papers written by AI agents: [one](https://github.com/scottnarmstrong/boundary-layers/blob/main/paper/boundary-layers-to-all-orders.pdf) on expansions to all orders and [one](https://github.com/scottnarmstrong/boundary-layers/blob/main/paper/homogenized-boundary-data-structure.pdf) on the structure of the homogenized boundary data.'
+
+    - name: CoarseGraining
+      url: https://github.com/scottnarmstrong/CoarseGraining
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-09-15-000006
+      with: Tuomo Kuusi
+      text: 'A formalization, based on [this paper](https://doi.org/10.1007/s00222-025-01370-9), of coarse-graining theory for elliptic equations, including quenched homogenization estimates for isotropic random media. (There is also a decent amount of elliptic regularity theory formalized in this repo: Schauder & Calderon-Zygmund estimates, etc).'
+
+    - name: CoarseDeGiorgi
+      url: https://github.com/scottnarmstrong/CoarseDeGiorgi
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-10-11-000003
+      with: B. Avelin, T. Kuusi and A. Turpeinen
+      text: 'A complete formalization of [our joint paper](https://arxiv.org/abs/2610.11879) which extends the theory of De Giorgi-Nash-Moser to elliptic equations with symmetric coefficients which are possibly degenerate and unbounded but satisfy a coarse ellipticity condition. This applies to coefficients with possibly negative Besov regularity, under conditions on the exponents which are shown to be sharp.'
+
+    - name: drift-lean
+      url: https://github.com/scottnarmstrong/drift-lean
+      with: A. Bou-Rabee, B. Fehrman, T. Kuusi and A. Loher
+      text: 'A complete formalization of [our paper](https://hexagonmath.org/2612.02474v1) on quantitative homogenization of a diffusion in a small isotropic random drift in dimensions $d \geq 3$.'
+
+    - name: drift-problem-2d
+      url: https://github.com/scottnarmstrong/drift-problem-2d
+      with: Ahmed Bou-Rabee and Tuomo Kuusi
+      text: 'A formalization of the main theorems of [our paper](https://hexagonmath.org/2612.07955v1) on a diffusion in a small random drift in two dimensions, which is the critical dimension: at large scales the particle still behaves like a Brownian motion, and the relative strength of the drift decays like the inverse of the logarithm of the scale.'
+
+    - name: FPP-variance
+      url: https://github.com/nitromannitol/FPP-variance
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-11-01-000017
+      with: A. Bou-Rabee
+      text: 'A formalization of two joint papers: the [first paper](https://github.com/nitromannitol/FPP-variance/blob/main/papers/IsotropicVariance.pdf) proves a strictly sublinear variance bound in continuum first passage percolation (under an isotropy assumption) in all dimensions $d\geq 2$ and [the second](https://github.com/nitromannitol/FPP-variance/blob/main/papers/CurvatureVariance.pdf) proves the same bound for FPP on $\mathbb{Z}^d$ under curvature and regularity assumptions on shape.'
+
+    - name: GMCExplicitDelta
+      url: https://github.com/scottnarmstrong/GMCExplicitDelta
+      with: Ahmed Bou-Rabee and Tuomo Kuusi
+      text: 'Built on top of [subdiffusive-process](https://github.com/nitromannitol/subdiffusive-process). Computes an explicit threshold for the disorder strength $\delta$ in the coarse-graining cascade estimate at the heart of [our paper](https://arxiv.org/abs/2610.12335): it holds for $\delta \leq 0.366$ in $d=2$, $\delta \leq 0.188$ in $d=3$ and $\delta \leq 0.156$ in $d=4$. (The thresholds in the main theorems of the paper use further steps and are not yet explicit.)'
+
+    - name: HighContrastHomogenization
+      url: https://github.com/scottnarmstrong/HighContrastHomogenization/
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-09-25-000016
+      with: Tuomo Kuusi and Amélie Loher
+      text: 'A formalization of [our paper](https://arxiv.org/abs/2609.27647) proving that the scale at which homogenization occurs is at most a power of the ellipticity ratio for stationary random coefficient fields with a finite range of dependence.'
+
+    - name: SpontaneousStochasticity
+      url: https://github.com/scottnarmstrong/SpontaneousStochasticity
+      with: Ahmed Bou-Rabee and Tuomo Kuusi
+      text: 'A formalization of the main theorems of [our paper](https://github.com/scottnarmstrong/SpontaneousStochasticity/blob/main/doc/paper.pdf) on particles in a self-similar random incompressible flow: as the molecular diffusivity vanishes, the laws of the paths converge to a limit which is still random, and there is anomalous dissipation.'
+
+    - name: subdiffusive-process
+      url: https://github.com/nitromannitol/subdiffusive-process
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-10-11-000009
+      with: A. Bou-Rabee and Tuomo Kuusi
+      text: 'A complete formalization of [our joint paper](https://arxiv.org/abs/2610.12335) proving an anomalous scaling limit of a Brownian particle in a log-correlated potential.'
+
+    - name: Superdiffusion
+      url: https://github.com/scottnarmstrong/Superdiffusion
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-09-18-000001
+      with: Tuomo Kuusi
+      text: 'A complete formalization of [our paper](https://arxiv.org/abs/2601.22142) (joint with Ahmed Bou-Rabee) on power-law superdiffusion and anomalous elliptic regularity for a diffusion process in a random, multiscale divergence-free drift.'
+
+    - name: SuperdiffusionCLT
+      url: https://github.com/scottnarmstrong/SuperdiffusionCLT
+      palomar: https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-05-000008
+      text: 'A complete formalization of [our paper](https://link.springer.com/article/10.1007/s00222-026-01455-z) (joint with Tuomo Kuusi and Ahmed Bou-Rabee) proving a $\sqrt{\log t}$-type superdiffusion and superdiffusive central limit theorem for a Brownian motion in a critically-correlated random divergence-free drift.'
+
+- section: "PDE & Fluids"
+  repos:
+
+    - name: A-free-measures
+      url: https://github.com/scottnarmstrong/A-free-measures
+      text: 'A complete formalization of the paper of [De Philippis and Rindler](https://arxiv.org/abs/1601.06543) (Ann. of Math. 2016) on the structure of $\mathcal{A}$-free measures, for operators of every order with variable coefficients, together with all the applications in the paper, such as Alberti’s rank-one theorem and the converse of Rademacher’s theorem.'
+
+    - name: CaffarelliKohnNirenberg
+      url: https://github.com/scottnarmstrong/CaffarelliKohnNirenberg
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-09-22-000003
+      with: Vlad Vicol
+      text: 'Formalizes the Caffarelli–Kohn–Nirenberg partial regularity theorem for the three-dimensional incompressible Navier–Stokes equations: the singular set of a suitable weak solution has zero one-dimensional parabolic Hausdorff measure. Includes two $\varepsilon$-regularity criteria and allows forcing locally in $L^q$ for $q > 5/2$. An accompanying manuscript presents the proof.'
+
+    - name: CIVAxisymmetric
+      url: https://github.com/scottnarmstrong/CIVAxisymmetric/
+      palomar: https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-03-000004
+      with: Vlad Vicol
+      text: 'A formalization of the [paper by Constantin, Ignatova and Vicol](https://arxiv.org/abs/2609.20803) on the regularity of asymptotically axisymmetric solutions to the 3D Navier-Stokes equations with analytic forcing. This paper shows that the blow-up solution with smooth forcing term constructed by OpenAI cannot be improved to an analytic forcing term.'
+
+    - name: DeGiorgi
+      url: https://github.com/scottnarmstrong/DeGiorgi
+      with: Julia Kempe
+      text: 'Formalizes De Giorgi–Nash–Moser theory for uniformly elliptic divergence-form equations with bounded measurable coefficients: local boundedness, weak and strong Harnack inequalities, and Hölder regularity. *This was the first major PDE theorem formalized so I keep this repo in the list for historical reasons, but the code is not pretty and I do not suggest building on top of it. A much better formulation of De Giorgi–Nash–Moser is found in EllipticRegularityLean below.*'
+
+    - name: EllipticRegularityLean
+      url: https://github.com/scottnarmstrong/EllipticRegularityLean
+      with: Tuomo Kuusi and Amélie Loher
+      text: 'A formalization of regularity theory of divergence-form elliptic and parabolic equations with measurable coefficients: Schauder and Calderón–Zygmund estimates, the Meyers estimate, De Giorgi–Nash–Moser theory, elliptic and parabolic Harnack inequalities, and Green function and Nash–Aronson bounds. Also includes monotonicity formulas and Yudovich uniqueness for the 2D Euler equations.'
+
+    - name: EscauriazaSereginSverak
+      url: https://github.com/scottnarmstrong/EscauriazaSereginSverak
+      palomar: https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-03-000006
+      text: 'Formalizes the [Escauriaza-Seregin-Šverák](https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=rm&paperid=609&option_lang=eng) and Ladyzhenskaya-Prodi-Serrin regularity theorems for the three-dimensional incompressible Navier–Stokes equations: Leray–Hopf solutions satisfying the critical space-time integrability conditions are smooth at positive times and unique. An accompanying manuscript presents the proofs.'
+
+    - name: hoermander-rothschild-stein
+      url: https://github.com/amelieloher/hoermander-rothschild-stein
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-10-09-000014
+      with: Amélie Loher
+      text: 'Hörmander’s theory of hypoellipticity, and the Rothschild–Stein theory: lifting to homogeneous groups, fundamental solutions, and sharp Sobolev and Hölder estimates for sums of squares of vector fields, with Baker-Campbell-Hausdorff, Chow-Rashevskii and the Nagel-Stein-Wainger ball-box theorem. We also prove sharp Gaussian heat kernel bounds on Carnot groups.'
+
+    - name: WaveTurbulence-dev
+      url: https://github.com/scottnarmstrong/WaveTurbulence-dev
+      palomar: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000014
+      with: Ahmed Bou-Rabee
+      text: 'Formalization of [Deng-Hani’s long-time derivation](https://arxiv.org/abs/2311.10082) of wave turbulence theory, including their previous papers it relies on.'
+
+- section: "Mathematical Physics & Probability"
+  repos:
+
+    - name: BKARForestFormula
+      url: https://github.com/scottnarmstrong/BKARForestFormula
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-09-19-000003
+      text: 'Formalizes the Brydges–Kennedy–Abdesselam–Rivasseau forest interpolation formula for smooth functions, expressing a fully coupled quantity as a sum of integrals indexed by forests, as stated for example in [Abdesselam and Rivasseau](https://arxiv.org/abs/hep-th/9409094). This is a fundamental tool for cluster expansions used in constructive field theory.'
+
+    - name: Critical2DKPZ
+      url: https://github.com/scottnarmstrong/Critical2DKPZ
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-10-28-000014
+      text: 'A formalization of [this paper](https://arxiv.org/abs/2610.31614) by Berger, Caravenna, Clark, Dunlap, Gu, Liu, Nakajima, Sun, Tsai, Xie and Zygouras on *the critical 2D KPZ process*, the limit of the centered logarithms of the partition functions of directed polymers on $\mathbb{Z}^2$ at critical disorder. The repository also proves four new properties of the process, written up in [a short note](https://github.com/scottnarmstrong/Critical2DKPZ/blob/main/docs/four-results.pdf).'
+
+    - name: DOZZ
+      url: https://github.com/scottnarmstrong/DOZZ
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-10-11-000008
+      with: Amélie Loher
+      text: 'Formalization of the theorem of [Kupiainen, Rhodes and Vargas](https://doi.org/10.4007/annals.2020.191.1.2) that the three-point structure constants of Liouville conformal field theory on the Riemann sphere, defined probabilistically through the Gaussian free field and Gaussian multiplicative chaos, are given by the formula conjectured by Dorn and Otto and by Zamolodchikov and Zamolodchikov (DOZZ).'
+
+    - name: elboim-sly
+      url: https://github.com/scottnarmstrong/elboim-sly
+      palomar: https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-04-000011&version=1
+      with: Ahmed Bou-Rabee
+      text: 'A complete formalization of [the paper of Elboim and Sly](https://arxiv.org/abs/2211.17023) proving that in $d \ge  5$ and for $\beta$ large, the interchange permutation of $\mathbb{Z}^d$ almost surely has an infinite cycle.'
+
+    - name: Frohlich-Spencer
+      url: https://github.com/scottnarmstrong/Frohlich-Spencer
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-10-12-000007
+      with: Amélie Loher
+      text: 'Formalization of three papers of Fröhlich & Spencer on phase transitions in lattice systems with an abelian symmetry and on localization: the Kosterlitz–Thouless transition [(1981)](https://doi.org/10.1007/BF01208273), massless phases of lattice gauge theories and spin systems [(1982)](https://doi.org/10.1007/BF01213610), and the absence of diffusion in the Anderson model [(1983)](https://doi.org/10.1007/BF01209475). The two-dimensional multiscale analysis follows the finite-volume presentation of [Kharash and Peled](https://arxiv.org/abs/1711.04720v1).'
+
+    - name: KPZ-directed-landscape
+      url: https://github.com/scottnarmstrong/KPZ-directed-landscape
+      text: 'The directed landscape and the KPZ fixed point: the construction of the directed landscape of Dauvergne, Ortmann and Virág (contributed by Chris Janjigian), and its identification with the law given by the formulas of Matetski, Quastel and Remenik. FPP-fluctuations below is built on top of it.'
+
+    - name: LiebThirring
+      url: https://github.com/scottnarmstrong/LiebThirring/
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-10-08-000006
+      with: Amélie Loher
+      text: 'Formalization of non-relativistic Coulomb matter in three dimensions: stability of matter, Lieb’s ionization bound, the thermodynamic limit and the Thomas–Fermi limit.'
+
+    - name: MarkovProcess
+      url: https://github.com/scottnarmstrong/MarkovProcess
+      palomar: https://palomar-registry.org/entry?id=PALOMAR-2026-09-15-000007
+      text: 'Constructs continuous-path strong Markov processes from conservative Feller semigroups satisfying a Kolmogorov moment condition, with existence and uniqueness for every starting point. Includes killed processes, exit laws, Dynkin’s formula, optional stopping, and Feynman–Kac semigroups for bounded potentials.'
+
+    - name: RegularityStructures
+      url: https://github.com/scottnarmstrong/RegularityStructures
+      palomar: https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-27-000014
+      text: 'Formalization of Hairer’s convergence theorem for the dynamical $\Phi^4_3$ model ([A theory of regularity structures](https://doi.org/10.1007/s00222-014-0505-4), Theorem 1.15) for smooth initial data. The general theory is formalized along the way, in the semigroup formulation of [Hoshino](https://arxiv.org/abs/2310.07396): the reconstruction theorem, the multilevel Schauder estimate, and maximal solutions.'
+
+    - name: TriangularMinimality
+      url: https://github.com/scottnarmstrong/TriangularMinimality/
+      with: Sylvia Serfaty
+      text: 'Formalization of the [OpenAI paper](https://github.com/openai/math/tree/main/preprints/Triangular-minimality-for-planar-Coulomb-renormalized-energy-September-23-2026) which proves that the triangular lattice is the minimizer for the renormalized Coulomb interaction in the plane. The OpenAI paper has a computer-assisted interval arithmetic step, which we replace by a certificate that the Lean kernel checks.'
+
+- section: "In progress"
+  repos:
+
+    - name: balaban-lean
+      url: https://github.com/scottnarmstrong/balaban-lean
+      text: 'An attempted formalization of Balaban’s renormalization group analysis of the classical $O(N)$ spin model at low temperature in dimensions $d \geq 3$, following his papers from 1995–1999, the last two with O’Carroll. The two main theorems are stated in Lean but not yet proved; see [the progress page](https://github.com/scottnarmstrong/balaban-lean/blob/main/docs/PROGRESS.md) and [the list of open mathematical issues](https://github.com/scottnarmstrong/balaban-lean/blob/main/docs/BLOCKERS.md).'
+
+    - name: KAM-dev
+      url: https://github.com/scottnarmstrong/KAM-dev
+      with: Zohar Komargodski
+      text: 'A formalization of KAM and Nekhoroshev theory, with applications to celestial mechanics, Hamiltonian dynamics and nonlinear PDE, including a posteriori KAM with explicit constants and planetary KAM. The project also proves new planetary stability theorems based on the Laskar–Petit angular momentum deficit criterion, and turns numerical certificates checked by Lean’s kernel into rigorous existence and stability theorems.'
+
+    - name: QED-dev
+      url: https://github.com/scottnarmstrong/QED-dev
+      text: 'Calculations of the anomalous magnetic moment of the electron, starting from the rules of quantum electrodynamics. The coefficients at one, two and three loops are proved, and four loops are in progress.'
+
+- section: "Tools and other projects"
+  repos:
+
+    - name: enslopification
+      url: https://github.com/scottnarmstrong/enslopification
+      text: 'Skill files for turning a completed Lean formalization into a human-readable paper.'
+
+    - name: eth-constants
+      url: https://github.com/scottnarmstrong/eth-constants
+      text: 'A fork of [Anthropic’s formalization](https://github.com/anthropics/formal-math/tree/main/eth) of its 3-SAT counting algorithm. It proves an explicit cutoff above which a modified version of the algorithm does not fall back on exhaustive search.'
+
+    - name: LeanAutoformalizationSkills
+      url: https://github.com/scottnarmstrong/LeanAutoformalizationSkills
+      text: 'My skill files for formalizing mathematics in Lean with Claude Code and Codex.'
+
+    - name: yang-mills-informalization
+      url: https://github.com/scottnarmstrong/yang-mills-informalization
+      text: 'A map, an outline and a manuscript of OpenAI’s Lean construction of four-dimensional Yang–Mills theory, in collaboration with [humanise-yang-mills](https://github.com/hairer/humanise-yang-mills).'
+
+- section: "Theorems proved by AI agents"
+  intro: 'The papers in these repositories were written by AI agents. My collaborators and I directed the projects, but I do not claim the results as my own work. The main theorems are proved in Lean.'
+  repos:
+
+    - name: FPP-fluctuations
+      url: https://github.com/scottnarmstrong/FPP-fluctuations
+      palomar: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000065
+      text: '[Fluctuations and curvature in planar first-passage percolation](https://hexagonmath.org/2612.02098v1) and [From planar first-passage percolation to the directed landscape](https://github.com/scottnarmstrong/FPP-fluctuations/blob/main/paper/landscape/landscape.pdf): for a general class of independent weights on $\mathbb{Z}^2$, the passage time to distance $n$ fluctuates at order $n^{1/3}$, the boundary of the limit shape has positive curvature, and the passage times converge to the directed landscape.'
+
+    - name: FPP-Geodesics
+      url: https://github.com/nitromannitol/FPP-Geodesics
+      palomar: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000015
+      with: A. Bou-Rabee
+      text: '[Geodesics and the limit shape in planar first-passage percolation](https://github.com/nitromannitol/FPP-Geodesics/blob/main/papers/simplified/Combined/paper.pdf): the five theorems of [Ahlberg and Hoffman](https://arxiv.org/abs/1609.02447v2) on infinite geodesics, the absence of bigeodesics and, for independent weights under conditions on their law, the differentiability and strict convexity of the limit shape. OpenAI proved the statements about the limit shape earlier for [Gamma and exponential weights](https://github.com/openai/math/tree/main/preprints/Strict-convexity-and-differentiability-of-the-planar-exponential-first-passage-limit-shape-September-24-2026), respectively, and [the absence of bigeodesics](https://github.com/openai/math/tree/main/preprints/No-bigeodesics-in-planar-first-passage-percolation-September-24-2026) for independent weights, given the theorems of Ahlberg and Hoffman.'
+
+    - name: High-Contrast-Homogenization-Lean
+      url: https://github.com/nitromannitol/High-Contrast-Homogenization-Lean
+      with: Ahmed Bou-Rabee, Tuomo Kuusi and Amélie Loher
+      text: '[The sample size of a random conductor at high contrast](https://github.com/nitromannitol/High-Contrast-Homogenization-Lean/blob/main/papers/HighContrast.pdf): in dimensions four and higher, a sample whose side is proportional to the contrast is large enough to measure the effective conductivity, and in the worst case it has to be that large.'
+
+    - name: planar-superdiffusion
+      url: https://github.com/scottnarmstrong/planar-superdiffusion
+      with: Ahmed Bou-Rabee and Tuomo Kuusi
+      text: '[Superdiffusion and contour lines in planar random flows](https://hexagonmath.org/2612.07977v1): a particle in a planar random flow with roughness exponent $\gamma$ travels a distance of order $t^{1/(2-\gamma)}$ if $2\gamma < D$, where $D$ is the dimension of the contour lines of the stream function, and the contour lines slow it down if $2\gamma > D$, as Isichenko and Kalda predicted in 1991.'
+
+    - name: quantum-diffusion
+      url: https://github.com/scottnarmstrong/quantum-diffusion
+      with: Ahmed Bou-Rabee and Tuomo Kuusi
+      text: '[Quantum diffusion in Wegner’s orbital model](https://hexagonmath.org/2612.08391v1): a quantum particle in Wegner’s model on $\mathbb{Z}^3$ diffuses, for energies in the bulk of the spectrum, if the number of orbitals at each site is large enough.'

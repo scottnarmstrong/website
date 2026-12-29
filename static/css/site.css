@@ -110,8 +110,8 @@ figcaption { font-size: 15px; color: var(--muted); margin-top: 8px; }
   header { padding: 18px 20px; }
   .name { font-size: 32px; }
   .tagline { font-size: 16px; }
-  header nav { gap: 4px 14px; width: 100%; max-width: 420px; justify-content: space-between; }
-  header nav a { font-size: 14.5px; }
+  header nav { gap: 4px 10px; width: 100%; max-width: 420px; justify-content: space-between; }
+  header nav a { font-size: clamp(12.5px, 3.6vw, 14.5px); }
   main { margin: 16px 8px; padding: 26px 18px 34px; }
   h1 { font-size: 29px; }
   h2 { font-size: 23px; }

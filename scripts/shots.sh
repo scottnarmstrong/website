@@ -9,7 +9,7 @@ mkdir -p shots
 python3 -m http.server 8123 --bind 127.0.0.1 --directory _site >/dev/null 2>&1 &
 server=$!; trap 'kill $server' EXIT
 sleep 0.5
-pages=("$@"); [ $# -gt 0 ] || pages=(/ /publications/ /lean-repositories/ /cv/ /contact/ /blog/ /2023/05/anomalous-diffusion-fractal-homogenization/ /2026/10/autoformalization-is-now-very-easy/)
+pages=("$@"); [ $# -gt 0 ] || pages=(/ /publications/ /repositories/ /cv/ /contact/ /blog/ /2023/05/anomalous-diffusion-fractal-homogenization/ /2026/10/autoformalization-is-now-very-easy/)
 for p in "${pages[@]}"; do
   n=$(echo "$p" | sed 's#^/##;s#/$##;s#/#_#g'); n=${n:-home}
   for size in desktop:1280,2600 phone:390,2600; do

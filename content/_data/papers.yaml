@@ -1,4 +1,6 @@
 # Every paper is listed here once. The Papers page and the lists on the home page are generated from this file.
+# Only papers with Scott's name on them, wherever they are posted (arXiv, Hexagon, a repository). AI-written papers
+# without his name go on the GitHub repositories page, under "Theorems proved by AI agents".
 # Newest first within each section. Numbering is automatic.
 #   authors, title    as printed; $...$ is LaTeX
 #   journal, details  omit for preprints
@@ -20,6 +22,30 @@ selected:
   - '1406.0996' # Convex integral functionals
 
 preprints:
+
+  - authors: S. Armstrong, A. Bou-Rabee and T. Kuusi
+    title: Spontaneous stochasticity and anomalous dissipation in self-similar random incompressible flows
+    links:
+      PDF: https://github.com/scottnarmstrong/SpontaneousStochasticity/blob/main/doc/paper.pdf
+      Lean: https://github.com/scottnarmstrong/SpontaneousStochasticity
+
+  - authors: S. Armstrong, A. Bou-Rabee and T. Kuusi
+    title: Quantitative homogenization of a diffusion in a small random drift in two dimensions
+    links:
+      Hexagon: https://hexagonmath.org/2612.07955v1
+      Lean: https://github.com/scottnarmstrong/drift-problem-2d
+
+  - authors: S. Armstrong, A. Bou-Rabee, B. Fehrman, T. Kuusi and A. Loher
+    title: Quantitative homogenization of a diffusion in a small isotropic drift in dimensions larger than two
+    links:
+      Hexagon: https://hexagonmath.org/2612.02474v1
+      Lean: https://github.com/scottnarmstrong/drift-lean
+
+  - authors: S. Armstrong and V. Vicol
+    title: Anomalous regularization of passive scalars up to the Obukhov–Corrsin exponent
+    links:
+      Hexagon: https://hexagonmath.org/2611.00165v1
+      Lean: https://github.com/scottnarmstrong/AVAnomalousRegularization
 
   - authors: S. Armstrong and A. Bou-Rabee
     title: Fluctuation bounds for rotationally invariant first-passage percolation

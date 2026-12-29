@@ -11,7 +11,7 @@ Unfinished posts can sit in `drafts/`, which git ignores.
 | To change | Edit |
 |---|---|
 | Papers (Papers page and the home page lists) | `content/_data/papers.yaml` |
-| Lean page | `content/_data/lean.yaml`, introduction in `text/lean.md` |
+| GitHub repositories page | `content/_data/repositories.yaml`, introduction in `text/repositories.md` |
 | Home page text | `text/home.md` |
 | CV, Contact | `content/cv.md`, `content/contact.md` |
 | Blog posts | `content/posts/YYYY-MM-DD-short-title.md` |
@@ -33,16 +33,18 @@ To undo a published change: `git revert <commit>`, then push.
 
 - Do not change Scott's wording without asking. Point out typos; do not silently fix them.
 - American spelling.
-- Published addresses never change. `scripts/old-addresses.txt` lists those inherited from WordPress.
+- Published addresses never change. `scripts/old-addresses.txt` lists those inherited from WordPress. If a page moves, add the old address to `content/redirects.njk`.
 - Check facts at the source: take titles, authors and journal details from arXiv or the publisher, never from memory.
 
 ## Recipes
 
 **New arXiv paper.** Add an entry at the top of `preprints` in `papers.yaml`, copying the form of its neighbors. Numbering is automatic. To feature it on the home page, add its identifier to `selected`.
 
+**Paper or AI result?** What counts is whether Scott's name is on the paper. If it is, the paper goes in `papers.yaml`, also when it is on Hexagon (use a `Hexagon` link in place of `arXiv`). If it is not, it never goes in `papers.yaml`: list its repository in the last section of `repositories.yaml`, "Theorems proved by AI agents". Ask Scott when in doubt.
+
 **A preprint is published.** Move its entry to the top of `articles` (newest first), and add `journal`, `details` and a `journal` link, preferably `https://doi.org/...`. Accepted but not out: `details: to appear`.
 
-**New Lean repository.** Add it to the right section of `lean.yaml`, and add a `Lean` link to the paper in `papers.yaml`.
+**New repository.** Only public repositories which are Scott's or joint with him; those of coauthors alone are just linked from the paper. Add it to the right section of `repositories.yaml`, and add a `Lean` link to the paper in `papers.yaml`.
 
 **New post.** Create `content/posts/2027-01-15-short-title.md`; it appears at `/2027/01/short-title/`:
 

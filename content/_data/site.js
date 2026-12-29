@@ -12,6 +12,6 @@ export default {
     ["CV", "/cv/"],
     ["Papers", "/publications/"],
     ["Blog", "/blog/"],
-    ["Lean", "/lean-repositories/"],
+    ["Repos", "/repositories/"],
   ],
 };

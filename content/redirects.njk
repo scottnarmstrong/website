@@ -1,0 +1,10 @@
+---
+# Old addresses that moved. To move a page, add its old address here.
+moved:
+  - { from: /lean-repositories/, to: /repositories/, title: GitHub repositories }
+  - { from: /category/uncategorized/, to: /blog/, title: Blog }
+pagination: { data: moved, size: 1, alias: page_moved }
+permalink: "{{ page_moved.from }}"
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{{ page_moved.title }} - Scott Armstrong</title><link rel="canonical" href="{{ site.url }}{{ page_moved.to }}"><meta http-equiv="refresh" content="0; url={{ page_moved.to | htmlBaseUrl }}"></head><body><a href="{{ page_moved.to }}">{{ page_moved.title }}</a></body></html>
