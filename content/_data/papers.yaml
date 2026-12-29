@@ -284,6 +284,7 @@ articles:
     links:
       arXiv: '1607.06716'
       journal: https://doi.org/10.1007/s00205-017-1142-z
+      Lean: https://github.com/scottnarmstrong/boundary-layers
 
   - authors: S. Armstrong and J. Lin
     title: Optimal quantitative estimates in stochastic homogenization for elliptic equations in nondivergence form
