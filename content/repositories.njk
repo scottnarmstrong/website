@@ -11,19 +11,4 @@ permalink: /repositories/
 {% for r in s.repos %}<li><strong><a href="{{ r.url }}">{{ r.name }}</a></strong>{% if r.with or r.status %} ({% if r.with %}with {{ r.with }}{% endif %}{% if r.with and r.status %}, {% endif %}{{ r.status }}){% endif %}. {{ r.text | inline | safe }}{% if r.ai %} <em>{{ r.ai }} by AI agents.</em>{% endif %} <a href="{{ r.url }}">Github</a>{% if r.palomar %} | <a href="{{ r.palomar }}">Palomar</a>{% endif %}</li>
 {% endfor %}</ul>
 {% endfor %}
-<div class="counter">
-  <span class="offscreen">{{ lean.lines | thousands }}</span>
-  <span class="wheels" aria-hidden="true">{% for c in lean.lines | thousands %}{% if c == "," %}<i>,</i>{% else %}<b style="--n:{{ c }};--i:{{ loop.revindex0 }}"></b>{% endif %}{% endfor %}</span>
-  <p>lines of Lean in these repositories, and counting</p>
-  <p class="note">Includes several million lines of numerical certificates. Last count: {{ lean.date | longDate }}.</p>
-</div>
-<script>
-// The wheels stand at the total; if the reader allows motion, they roll up from zero when the counter comes into view.
-if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
-  const counter = document.querySelector(".counter");
-  counter.classList.add("zero");
-  new IntersectionObserver(([e], o) => {
-    if (e.isIntersecting) { counter.classList.add("roll"); counter.classList.remove("zero"); o.disconnect(); }
-  }, { threshold: 0.6 }).observe(counter);
-}
-</script>
+<p>Together these repositories contain {{ lean.lines | thousands }} lines of Lean, including several million lines of numerical certificates (last count: {{ lean.date | longDate }}).</p>

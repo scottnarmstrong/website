@@ -6,7 +6,7 @@
 #   with             collaborators, printed as (with ...)
 #   status           optional, e.g. in progress
 #   ai: Paper        (or Papers) written by AI agents and unsigned; prints "Paper by AI agents."
-#   fork_of          optional original of a fork; its files are left out of the line counter
+#   fork_of          optional original of a fork; its files are left out of the line count
 #   palomar          optional Palomar registry link
 
 - section: "Projects"

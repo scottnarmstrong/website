@@ -1,5 +1,5 @@
 // npm run count-lean: counts the lines of Lean in the repositories listed in content/_data/repositories.yaml
-// (default branch, every .lean file) and writes the total to content/_data/lean.json, for the counter on that page.
+// (default branch, every .lean file) and writes the total to content/_data/lean.json, which that page prints at the bottom.
 // Identical files count once. For a fork, files which are identical in the original (fork_of) do not count.
 // Each archive is streamed from GitHub; nothing else is written to disk. Any failure leaves the old total in place.
 import fs from "node:fs";

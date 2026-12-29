@@ -99,18 +99,6 @@ figcaption { font-size: 15px; color: var(--muted); margin-top: 8px; }
 .eq:target, li:target > .meta { background: #fff6cc; }
 .katex { font-size: 1.12em; }
 
-/* Line counter on the repositories page. Each wheel is the strip 0-9, twice; --n is its digit, --i its place from the right. */
-.counter { margin: 52px 0 8px; text-align: center; }
-.counter p { margin: 12px 0 0; }
-.counter .note { margin-top: 2px; font-size: 14px; color: var(--muted); }
-.offscreen { position: absolute; left: -999px; }
-.wheels { display: inline-flex; gap: 3px; padding: 7px; border-radius: 6px; background: #222; color: #fff; font: 700 34px/46px "Courier New", Courier, monospace; }
-.wheels b { width: 30px; height: 46px; overflow: hidden; border-radius: 3px; background: linear-gradient(#111, #484848 50%, #111); }
-.wheels b::before { content: "0\A 1\A 2\A 3\A 4\A 5\A 6\A 7\A 8\A 9\A 0\A 1\A 2\A 3\A 4\A 5\A 6\A 7\A 8\A 9"; display: block; white-space: pre; transform: translateY(calc((var(--n) + 10) * -46px)); }
-.wheels i { width: 12px; text-indent: -5px; font-style: normal; }
-.counter.zero .wheels b::before { transform: none; }
-.counter.roll .wheels b::before { transition: transform calc(3.4s - var(--i) * 0.2s) cubic-bezier(0.15, 0.6, 0.2, 1); }
-
 /* Comments */
 #comments ol { list-style: none; padding: 0; }
 #comments li { margin: 0 0 26px; }
@@ -130,9 +118,6 @@ figcaption { font-size: 15px; color: var(--muted); margin-top: 8px; }
   .intro { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .intro img { width: 160px; }
   .papers { padding-left: 30px; }
-  .wheels { gap: 2px; padding: 5px; font-size: 27px; }
-  .wheels b { width: 24px; }
-  .wheels i { width: 9px; text-indent: -4px; }
   .theorem { padding: 14px 14px 1px; }
   .eq { grid-template-columns: minmax(0, 1fr) 36px; }
   .eq-body { grid-column: 1; }
