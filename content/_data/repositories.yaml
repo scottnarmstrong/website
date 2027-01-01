@@ -46,7 +46,7 @@
     - name: euclidean-field-theories
       url: https://github.com/amelieloher/euclidean-field-theories
       with: Amélie Loher
-      text: 'Eight papers on five random fields, with a guide to each: the $\varphi^4$ model in dimension four, the long-range $\varphi^4$ model just below its critical dimension, the $O(n)$ model in dimension two, lattice Yang–Mills theory in dimension four and the KPZ equation in dimension two. They follow the strength of the interaction from one length scale to the next, by coarse-graining the Helffer–Sjöstrand operator of the field, and their main theorems are formalized. We sign the papers on [the $\varphi^4$ model](https://github.com/amelieloher/euclidean-field-theories/blob/main/phi44/paper/phi44.pdf), [its long-range version](https://github.com/amelieloher/euclidean-field-theories/blob/main/phi44ep/paper/phi44eps.pdf) and [the KPZ equation at weak coupling](https://github.com/amelieloher/euclidean-field-theories/blob/main/kpz-2d/paper-weak/KPZ-weak.pdf); the other five were written by AI agents and are unsigned.'
+      text: 'Eight papers on five random fields, with a guide to each: the $\varphi^4$ model in dimension four, the long-range $\varphi^4$ model just below its critical dimension, the $O(n)$ model in dimension two, lattice Yang–Mills theory in dimension four and the KPZ equation in dimension two. They follow the strength of the interaction from one length scale to the next, by coarse-graining the Helffer–Sjöstrand operator of the field, and their main theorems are formalized.'
 
     - name: FPP-fluctuations
       url: https://github.com/scottnarmstrong/FPP-fluctuations
@@ -75,7 +75,7 @@
     - name: Intermittency
       url: https://github.com/scottnarmstrong/Intermittency
       with: Shayan Zahedi
-      text: 'A complete formalization of [our paper](https://arxiv.org/abs/2612.50939) on the intermittency of a passive scalar in a self-similar random incompressible flow. The paper identifies the anomalous exponents of the structure functions to leading order in the Hurst exponent: they follow the lognormal law which Kolmogorov and Obukhov proposed in 1962, and the intermittency coefficient, a free parameter in their theory, is computed. The repository also contains five companion papers, whose theorems are formalized too; four of them were written by AI agents and are unsigned.'
+      text: 'A complete formalization of [our paper](https://arxiv.org/abs/2612.50939) on the intermittency of a passive scalar in a self-similar random incompressible flow. The paper identifies the anomalous exponents of the structure functions to leading order in the Hurst exponent: they follow the lognormal law which Kolmogorov and Obukhov proposed in 1962, and the intermittency coefficient, a free parameter in their theory, is computed. The repository also contains five companion papers, whose theorems are formalized too.'
 
     - name: KAM-dev
       url: https://github.com/scottnarmstrong/KAM-dev
