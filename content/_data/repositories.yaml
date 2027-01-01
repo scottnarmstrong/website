@@ -43,6 +43,11 @@
       fork_of: anthropics/formal-math
       text: 'A fork of [Anthropic’s formalization](https://github.com/anthropics/formal-math/tree/main/eth) of its 3-SAT counting algorithm. It proves an explicit cutoff above which a modified version of the algorithm does not fall back on exhaustive search.'
 
+    - name: euclidean-field-theories
+      url: https://github.com/amelieloher/euclidean-field-theories
+      with: Amélie Loher
+      text: 'Eight papers on five random fields, with a guide to each: the $\varphi^4$ model in dimension four, the long-range $\varphi^4$ model just below its critical dimension, the $O(n)$ model in dimension two, lattice Yang–Mills theory in dimension four and the KPZ equation in dimension two. They follow the strength of the interaction from one length scale to the next, by coarse-graining the Helffer–Sjöstrand operator of the field, and their main theorems are formalized. We sign the papers on [the $\varphi^4$ model](https://github.com/amelieloher/euclidean-field-theories/blob/main/phi44/paper/phi44.pdf), [its long-range version](https://github.com/amelieloher/euclidean-field-theories/blob/main/phi44ep/paper/phi44eps.pdf) and [the KPZ equation at weak coupling](https://github.com/amelieloher/euclidean-field-theories/blob/main/kpz-2d/paper-weak/KPZ-weak.pdf); the other five were written by AI agents and are unsigned.'
+
     - name: FPP-fluctuations
       url: https://github.com/scottnarmstrong/FPP-fluctuations
       palomar: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000065
@@ -67,6 +72,11 @@
       ai: Paper
       text: '[The sample size of a random conductor at high contrast](https://github.com/nitromannitol/High-Contrast-Homogenization-Lean/blob/main/papers/HighContrast.pdf): in dimensions four and higher, a sample whose side is proportional to the contrast is large enough to measure the effective conductivity, and in the worst case it has to be that large.'
 
+    - name: Intermittency
+      url: https://github.com/scottnarmstrong/Intermittency
+      with: Shayan Zahedi
+      text: 'A complete formalization of [our paper](https://arxiv.org/abs/2612.50939) on the intermittency of a passive scalar in a self-similar random incompressible flow. The paper identifies the anomalous exponents of the structure functions to leading order in the Hurst exponent: they follow the lognormal law which Kolmogorov and Obukhov proposed in 1962, and the intermittency coefficient, a free parameter in their theory, is computed. The repository also contains five companion papers, whose theorems are formalized too; four of them were written by AI agents and are unsigned.'
+
     - name: KAM-dev
       url: https://github.com/scottnarmstrong/KAM-dev
       with: Zohar Komargodski
@@ -82,7 +92,7 @@
     - name: QED-dev
       url: https://github.com/scottnarmstrong/QED-dev
       status: in progress
-      text: 'Calculations of the anomalous magnetic moment of the electron. Lean proves the exact coefficients at one, two and three loops, which were found by [Schwinger](https://doi.org/10.1103/PhysRev.73.416) (1948), by [Petermann](https://doi.org/10.5169/seals-112823) and [Sommerfield](https://doi.org/10.1103/PhysRev.107.328) (1957), and by [Laporta and Remiddi](https://doi.org/10.1016/0370-2693%2896%2900439-X) (1996). Everything is derived from the rules of quantum electrodynamics, with no numerical input from the physics literature. With the measured value of $\alpha$, three loops give the first ten digits of $g/2$. [Today’s measurement](https://doi.org/10.1103/PhysRevLett.130.071801) is about 400 times more precise than the three-loop theory, which is why four loops matter. The four-loop coefficient, a sum of 891 Feynman diagrams computed by [Laporta](https://doi.org/10.1016/j.physletb.2017.06.056) in 2017, is in progress.'
+      text: 'Calculations of the anomalous magnetic moment of the electron. Lean proves the exact coefficients at one, two and three loops, which were found by [Schwinger](https://doi.org/10.1103/PhysRev.73.416) (1948), by [Petermann](https://doi.org/10.5169/seals-112823) and [Sommerfield](https://doi.org/10.1103/PhysRev.107.328) (1957), and by [Laporta and Remiddi](https://doi.org/10.1016/0370-2693%2896%2900439-X) (1996). It also proves the four-loop coefficient, a sum of 891 Feynman diagrams computed by [Laporta](https://doi.org/10.1016/j.physletb.2017.06.056) in 2017, with an error below $10^{-31}$. Everything is derived from the rules of quantum electrodynamics, with no numerical input from the physics literature. With the measured value of $\alpha$, four loops give the first eleven digits of $g/2$. [Today’s measurement](https://doi.org/10.1103/PhysRevLett.130.071801) is about 18 times more precise than the four-loop theory; what is missing is mostly the effect of quarks and the five-loop term. The very small contributions of muons and taus at four loops are in progress.'
 
     - name: quantum-diffusion
       url: https://github.com/scottnarmstrong/quantum-diffusion

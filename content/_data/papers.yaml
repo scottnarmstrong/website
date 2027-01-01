@@ -23,6 +23,12 @@ selected:
 
 preprints:
 
+  - authors: S. Armstrong and S. Zahedi
+    title: Anomalous scaling of structure functions in self-similar random incompressible flows
+    links:
+      arXiv: '2612.50939'
+      Lean: https://github.com/scottnarmstrong/Intermittency
+
   - authors: S. Armstrong, A. Bou-Rabee and T. Kuusi
     title: Spontaneous stochasticity and anomalous dissipation in self-similar random incompressible flows
     links:
